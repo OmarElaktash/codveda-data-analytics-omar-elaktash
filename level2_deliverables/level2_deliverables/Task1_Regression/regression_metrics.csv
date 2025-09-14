@@ -1,0 +1,2 @@
+dataset_used,feature,target,train_rows,test_rows,coef,intercept,r2_train,r2_test,mse_train,mse_test,rmse_train,rmse_test
+/mnt/data/codveda_outputs/2) Stock Prices Data Set__CLEAN.csv,open,close,397977,99495,0.9999532398747447,0.022088844491861437,0.9996991902206473,0.9997451727947394,3.0920420643404163,2.641767815374783,1.7584203320993579,1.6253515974627715

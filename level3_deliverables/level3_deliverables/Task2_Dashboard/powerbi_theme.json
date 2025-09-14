@@ -1,0 +1,28 @@
+{
+  "name": "Codveda Clean",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "fontSize": 10
+          }
+        ]
+      }
+    }
+  },
+  "dataColors": [
+    "#0061b5",
+    "#12939a",
+    "#ef5b5b",
+    "#f2c14e",
+    "#7a5195",
+    "#003f5c",
+    "#ffa600"
+  ]
+}

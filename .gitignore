@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.venv
+# Data and artifacts
+data/
+*.pbix
+*.pbit
+*.zip
+# OS
+.DS_Store
+Thumbs.db

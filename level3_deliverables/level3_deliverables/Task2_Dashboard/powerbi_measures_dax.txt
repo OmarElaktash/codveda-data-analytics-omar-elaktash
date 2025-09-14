@@ -1,0 +1,16 @@
+
+-- paste these into a Modeling > New Measure in Power BI
+Total Volume = SUM ( 'fact_prices_daily.csv'[volume] )
+
+Average Close = AVERAGE ( 'fact_prices_daily.csv'[close] )
+
+MoM Close % = 
+VAR CurrentMonth = SELECTEDVALUE ( 'fact_prices_daily.csv'[year_month] )
+VAR PrevMonth =
+    CALCULATE ( MAX ( 'fact_prices_daily.csv'[year_month] ), DATEADD ( 'dim_calendar'[date], -1, MONTH ) )
+VAR Curr = [Average Close]
+VAR Prev = CALCULATE ( [Average Close], DATEADD ( 'dim_calendar'[date], -1, MONTH ) )
+RETURN
+DIVIDE ( Curr - Prev, Prev )
+
+YTD Volume = TOTALYTD ( [Total Volume], 'dim_calendar'[date] )

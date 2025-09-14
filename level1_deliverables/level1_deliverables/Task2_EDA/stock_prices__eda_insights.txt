@@ -1,0 +1,7 @@
+Dataset used: /mnt/data/codveda_outputs/2) Stock Prices Data Set__CLEAN.csv
+Rows: 497472, columns: 7
+Average open vs close: 86.35 vs 86.37.
+Volume: median 2084896, skew suggested by boxplot if whiskers are uneven.
+Strong correlation: open ~ high (|r|=1.00).
+Strong correlation: low ~ open (|r|=1.00).
+Strong correlation: close ~ low (|r|=1.00).

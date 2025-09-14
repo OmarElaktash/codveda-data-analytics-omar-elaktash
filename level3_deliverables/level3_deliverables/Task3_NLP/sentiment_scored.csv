@@ -1,0 +1,733 @@
+Text,text_clean,polarity,subjectivity,sentiment,Sentiment
+ Enjoying a beautiful day at the park!              ,enjoy beauti day park,0.4,0.5,positive, Positive  
+ Traffic was terrible this morning.                 ,traffic wa terribl thi morn,0.0,0.0,neutral, Negative  
+ Just finished an amazing workout! 💪               ,finish amaz workout,0.0,0.0,neutral, Positive  
+ Excited about the upcoming weekend getaway!        ,excit about upcom weekend getaway,0.0,0.0,neutral, Positive  
+ Trying out a new recipe for dinner tonight.        ,tri out new recip dinner tonight,0.13636363636363635,0.45454545454545453,positive, Neutral   
+ Feeling grateful for the little things in life.    ,feel grate littl thing life,0.0,0.0,neutral, Positive  
+ Rainy days call for cozy blankets and hot cocoa.   ,raini day call cozi blanket hot cocoa,0.25,0.8500000000000001,positive, Positive  
+ The new movie release is a must-watch!             ,new movi releas is must watch,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Political discussions heating up on the timeline.  ,polit discuss heat timelin,0.0,0.0,neutral, Negative  
+ Missing summer vibes and beach days.               ,miss summer vibe beach day,0.0,0.0,neutral, Neutral   
+ Just published a new blog post. Check it out!      ,publish new blog post check it out,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Feeling a bit under the weather today.             ,feel bit weather today,0.0,0.0,neutral, Negative  
+ Exploring the city's hidden gems.                  ,explor citi s hidden gem,-0.16666666666666666,0.3333333333333333,negative, Positive  
+" New year, new fitness goals! 💪                    ",new year new fit goal,0.22424242424242424,0.43636363636363634,positive, Positive  
+ Technology is changing the way we live.            ,technolog is chang way we live,0.13636363636363635,0.5,positive, Neutral   
+ Reflecting on the past and looking ahead.          ,reflect past look ahead,-0.25,0.25,negative, Positive  
+ Just adopted a cute furry friend! 🐾              ,adopt cute furri friend,0.5,1.0,positive, Positive  
+ Late-night gaming session with friends.            ,late night game session friend,-0.35,0.5,negative, Positive  
+ Attending a virtual conference on AI.              ,attend virtual confer ai,0.0,0.0,neutral, Neutral   
+ Winter blues got me feeling low.                   ,winter blue got me feel low,0.0,0.2,neutral, Negative  
+ Sipping coffee and enjoying a good book.           ,sip coffe enjoy good book,0.55,0.55,positive, Positive  
+ Exploring the world of virtual reality.            ,explor world virtual realiti,0.0,0.0,neutral, Positive  
+ Productive day ticking off my to-do list.          ,product day tick off my to do list,0.0,0.0,neutral, Positive  
+ Just finished a challenging workout routine.       ,finish challeng workout routin,0.0,0.0,neutral, Positive  
+ Celebrating a milestone at work! 🎉               ,celebr mileston work,0.0,0.0,neutral, Positive  
+ Sunday brunch with friends.                        ,sunday brunch friend,0.0,0.0,neutral, Positive  
+ Learning a new language for personal growth.       ,learn new languag person growth,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Quiet evening with a good book.                    ,quiet even good book,0.35,0.4666666666666667,positive, Positive  
+ Reflecting on the importance of mental health.     ,reflect import mental health,-0.1,0.2,negative, Positive  
+ New painting in progress! 🎨                       ,new paint progress,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Weekend road trip to explore scenic views.         ,weekend road trip to explor scenic view,0.0,0.0,neutral, Positive  
+ Enjoying a cup of tea and watching the sunset.     ,enjoy cup tea watch sunset,0.4,0.5,positive, Positive  
+ Coding a new project with enthusiasm.              ,code new project enthusiasm,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Feeling inspired after attending a workshop.       ,feel inspir after attend workshop,0.0,0.0,neutral, Positive  
+ Winter sports day at the local park.               ,winter sport day local park,0.0,0.0,neutral, Positive  
+ Quality time with family this weekend.             ,qualiti time famili thi weekend,0.0,0.0,neutral, Positive  
+ Attending a live music concert tonight.            ,attend live music concert tonight,0.13636363636363635,0.5,positive, Positive  
+ Practicing mindfulness with meditation.            ,practic mind medit,0.0,0.0,neutral, Positive  
+ Trying out a new dessert recipe.                   ,tri out new dessert recip,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Excited about the upcoming gaming tournament.      ,excit about upcom game tournament,-0.4,0.4,negative, Positive  
+ Planning a garden makeover for spring.             ,plan garden makeov spring,0.0,0.0,neutral, Positive  
+ Celebrating a friend's birthday tonight! 🎂       ,celebr friend s birthday tonight,0.0,0.0,neutral, Positive  
+ Feeling accomplished after a productive day.       ,feel accomplish after product day,0.0,0.0,neutral, Positive  
+ A cozy evening with a good movie.                 ,cozi even good movi,0.7,0.6000000000000001,positive, Positive  
+ Exploring local art galleries this weekend.        ,explor local art galleri thi weekend,0.0,0.0,neutral, Positive  
+ New book release from my favorite author!          ,new book releas my favorit author,0.13636363636363635,0.45454545454545453,positive, Positive  
+ Attending a virtual reality meetup.                ,attend virtual realiti meetup,0.0,0.0,neutral, Positive  
+ Reflecting on the beauty of nature.                ,reflect beauti natur,0.0,0.0,neutral, Positive  
+ Cooking a special dinner for loved ones.           ,cook special dinner love one,0.4285714285714286,0.5857142857142856,positive, Positive  
+ Feeling optimistic about the week ahead.           ,feel optimist about week ahead,0.0,0.0,neutral, Positive  
+ Starting a new fitness challenge tomorrow! 💪     ,start new fit challeng tomorrow,0.2681818181818182,0.42727272727272725,positive, Positive  
+ Sunday bike ride through scenic trails.           ,sunday bike ride through scenic trail,0.0,0.0,neutral, Positive  
+ Can't believe the injustice happening in our society.,t believ injustic happen our societi,0.0,0.0,neutral, Anger        
+ Feeling a sense of fear after watching a thriller movie. ,feel sens fear after watch thriller movi,0.0,0.0,neutral, Fear         
+ Heartbroken after hearing the news about a natural disaster. ,heartbroken after hear news about natur disast,0.0,0.0,neutral, Sadness      
+ The state of the world's environment is just disgusting. ,state world s environ is disgust,0.0,0.0,neutral, Disgust      
+ Pure happiness: celebrating a loved one's achievement! ,pure happi celebr love one s achiev,0.35714285714285715,0.55,positive, Happiness    
+ Laughter is the best medicine—enjoying a comedy show. ,laughter is best medicin enjoy comedi show,0.7,0.4,positive, Joy          
+ Sharing love and positive vibes with everyone! ❤️      ,share love posit vibe everyon,0.5,0.6,positive, Love         
+ An amusing incident brightened up my day!               ,amus incid brighten my day,0.0,0.0,neutral, Amusement    
+ Enjoying a quiet evening with a book and some tea.      ,enjoy quiet even book tea,0.2,0.41666666666666663,positive, Enjoyment    
+ Admiring the beauty of nature during a peaceful hike.   ,admir beauti natur dure peac hike,0.0,0.0,neutral, Admiration   
+ Sending affectionate vibes to all my followers!          ,send affection vibe to my follow,0.0,0.0,neutral, Affection    
+ Experiencing awe at the breathtaking sunset.            ,experienc awe breathtak sunset,0.0,0.0,neutral, Awe          
+ Disappointed with the service at a local restaurant.    ,disappoint servic local restaur,0.0,0.0,neutral, Disappointed 
+ A surprise gift from a friend made my day!              ,surpris gift friend made my day,0.0,0.0,neutral, Surprise     
+ Finding acceptance in the midst of life's challenges.   ,find accept midst life s challeng,0.0,0.0,neutral, Acceptance   
+ Overflowing with adoration for my adorable pet! 🐾      ,overflow ador my ador pet,0.0,0.0,neutral, Adoration    
+ Anticipating a thrilling adventure in the coming weeks. ,anticip thrill adventur come week,0.0,0.0,neutral, Anticipation 
+ A bitter experience turned into a valuable lesson.      ,bitter experi turn valuabl lesson,-0.1,0.5,negative, Bitter       
+ Finding calmness in the midst of a busy day.            ,find calm midst busi day,0.30000000000000004,0.75,positive, Calmness     
+ Confusion clouds my mind as I navigate through decisions.,confus cloud my mind as i navig through decis,0.0,0.0,neutral, Confusion    
+ Excitement building up for the upcoming vacation!       ,excit build upcom vacat,0.0,0.0,neutral, Excitement   
+ Kindness witnessed today restored my faith in humanity. ,kind wit today restor my faith human,0.3,0.5,positive, Kind         
+ Pride in achieving a personal milestone.               ,pride achiev person mileston,0.0,0.0,neutral, Pride        
+ A moment of shame for not standing up against injustice. ,moment shame stand against injustic,0.0,0.0,neutral, Shame        
+ Fuming with anger after a heated argument.            ,fume anger after heat argument,-0.7,0.2,negative, Anger        
+ The fear of the unknown is keeping me up at night.    ,fear unknown is keep me night,-0.1,0.6,negative, Fear         
+ Heartfelt sadness after bidding farewell to a dear friend. ,heartfelt sad after bid farewel to dear friend,-0.25,1.0,negative, Sadness      
+ The state of corruption in our society is utterly disgusting. ,state corrupt our societi is utterli disgust,-0.5,1.0,negative, Disgust      
+ Overflowing happiness: welcoming a new family member!  ,overflow happi welcom new famili member,0.13636363636363635,0.45454545454545453,positive, Happiness    
+ Laughter is the key to joy—attending a stand-up comedy show. ,laughter is key to joy attend stand comedi show,0.4,0.6,positive, Joy          
+ Sending love to all my followers on this beautiful day! ❤️ ,send love to my follow thi beauti day,0.5,0.6,positive, Love         
+ Amused by the antics of my pet—it's pure amusement!      ,amus by antic my pet it s pure amus,0.21428571428571427,0.5,positive, Amusement    
+ Enjoying every moment of this trip—pure enjoyment!      ,enjoy everi moment thi trip pure enjoy,0.33809523809523806,0.5,positive, Enjoyment    
+ Admiring the dedication of volunteers at a local charity. ,admir dedic volunt local chariti,0.0,0.0,neutral, Admiration   
+ Sending affectionate vibes to friends and family.        ,send affection vibe to friend famili,0.0,0.0,neutral, Affection    
+ Awe-struck by the beauty of the night sky.               ,awe struck by beauti night sky,0.0,0.0,neutral, Awe          
+ Disappointed with the lack of progress in a personal project. ,disappoint lack progress person project,0.0,0.0,neutral, Disappointed 
+ A surprise visit from an old friend brought tears of joy. ,surpris visit old friend brought tear joy,0.45,0.2,positive, Surprise     
+ Embracing acceptance of life's ups and downs.           ,embrac accept life s up down,-0.15555555555555559,0.2888888888888889,negative, Acceptance   
+ Overflowing adoration for a cute rescue puppy! 🐶       ,overflow ador cute rescu puppi,0.5,1.0,positive, Adoration    
+ Anticipating the release of a much-awaited movie.       ,anticip releas much await movi,0.2,0.2,positive, Anticipation 
+ Bitter experience at the customer service department.   ,bitter experi custom servic depart,-0.1,0.5,negative, Bitter       
+ Finding calmness amidst the chaos of daily life.        ,find calm amidst chao daili life,0.30000000000000004,0.75,positive, Calmness     
+ Confusion reigns as I try to make sense of recent events.,confus reign as i tri to make sens recent event,0.0,0.25,neutral, Confusion    
+ Excitement building up for a surprise birthday party.   ,excit build surpris birthday parti,0.0,0.0,neutral, Excitement   
+ Witnessed an act of kindness that made my day.          ,wit act kind that made my day,0.6,0.9,positive, Kind         
+ Pride in completing a challenging fitness challenge.    ,pride complet challeng fit challeng,0.4,0.4,positive, Pride        
+ A moment of shame for not speaking up against injustice.,moment shame speak against injustic,0.0,0.0,neutral, Shame        
+ Reflecting on the beauty of diversity in our world.     ,reflect beauti divers our world,0.0,0.0,neutral, Acceptance   
+ Excitement for a quiet evening with a good book.        ,excit quiet even good book,0.35,0.4666666666666667,positive, Excitement   
+ Feeling bitter about the unfairness in the workplace.   ,feel bitter about unfair workplac,-0.3,0.75,negative, Bitter       
+ Calmness prevails as I practice mindfulness.            ,calm prevail as i practic mind,0.30000000000000004,0.75,positive, Calmness     
+ Confusion surrounds me as I navigate through life's choices. ,confus surround me as i navig through life s choic,0.0,0.0,neutral, Confusion 
+ Excitement for a weekend road trip to explore new places. ,excit weekend road trip to explor new place,0.13636363636363635,0.45454545454545453,positive, Excitement 
+ Kindness witnessed today restores my faith in humanity.  ,kind wit today restor my faith human,0.3,0.5,positive, Kind         
+ Pride in accomplishing personal and professional goals.  ,pride accomplish person profession goal,0.0,0.0,neutral, Pride        
+ Shame for not being true to my values in a difficult situation.,shame be true to my valu difficult situat,-0.07500000000000001,0.825,negative, Shame 
+" Revisiting old memories, feeling a sense of elation. ",revisit old memori feel sens elat,0.1,0.2,positive, Elation       
+ The victory of our team brought euphoria to the city. ,victori our team brought euphoria to citi,0.0,0.0,neutral, Euphoria      
+" Embracing the beauty of nature, a moment of contentment. ",embrac beauti natur moment content,0.0,0.0,neutral, Contentment   
+" Meditating by the serene lake, finding inner peace.   ",medit by seren lake find inner peac,0.0,0.16666666666666666,neutral, Serenity      
+ Overflowing with gratitude for life's blessings.      ,overflow gratitud life s bless,0.0,0.0,neutral, Gratitude     
+" Hopeful for a brighter tomorrow, despite challenges.  ",hope brighter tomorrow despit challeng,0.0,0.0,neutral, Hope          
+ Empowered to make a difference in my community.        ,empow to make differ my commun,0.0,0.0,neutral, Empowerment   
+ Compassion in action: supporting a local charity event. ,compass action support local chariti event,0.05,0.05,neutral, Compassion    
+" A moment of tenderness, connecting with loved ones.    ",moment tender connect love one,0.5,0.6,positive, Tenderness    
+ Arousal of excitement as I await a special announcement.,arous excit as i await special announc,0.35714285714285715,0.5714285714285714,positive, Arousal       
+ Enthusiastically diving into a new project.            ,enthusiast dive new project,0.13636363636363635,0.45454545454545453,positive, Enthusiasm    
+ Feeling a sense of fulfillment after reaching a milestone.,feel sens fulfil after reach mileston,0.0,0.0,neutral, Fulfillment  
+ Reverence for the beauty of a historic landmark.       ,rever beauti histor landmark,0.0,0.0,neutral, Reverence     
+ Elation after a surprise reunion with old friends.    ,elat after surpris reunion old friend,0.1,0.2,positive, Elation       
+ The euphoria of a live music concert under the stars.  ,euphoria live music concert star,0.13636363636363635,0.5,positive, Euphoria      
+ Contentment in the simplicity of a quiet Sunday.       ,content simplic quiet sunday,0.0,0.3333333333333333,neutral, Contentment   
+ Serenity found in the pages of a favorite book.        ,seren found page favorit book,0.0,0.0,neutral, Serenity      
+ Gratitude for the support received during tough times. ,gratitud support receiv dure tough time,-0.3888888888888889,0.8333333333333334,negative, Gratitude     
+ Hopeful about the possibilities of a new journey.      ,hope about possibl new journey,0.13636363636363635,0.45454545454545453,positive, Hope          
+ Empowerment through learning and personal growth.      ,empower through learn person growth,0.0,0.0,neutral, Empowerment   
+ Compassion towards those in need during the holidays.  ,compass toward those need dure holiday,0.0,0.0,neutral, Compassion    
+ Tenderness in the warmth of a cozy winter evening.     ,tender warmth cozi winter even,0.0,0.0,neutral, Tenderness    
+ Arousal of excitement for an upcoming adventure.       ,arous excit upcom adventur,0.0,0.0,neutral, Arousal       
+ Enthusiasm for a creative project in the making.       ,enthusiasm creativ project make,0.0,0.0,neutral, Enthusiasm    
+ Fulfillment in completing a challenging workout routine.,fulfil complet challeng workout routin,0.0,0.0,neutral, Fulfillment  
+ Reverence for the artistry displayed in a museum.      ,rever artistri display museum,0.0,0.0,neutral, Reverence     
+ Elation after achieving a personal goal.               ,elat after achiev person goal,0.0,0.0,neutral, Elation       
+ Elation over discovering a hidden gem in the city.   ,elat discov hidden gem citi,-0.16666666666666666,0.3333333333333333,negative, Elation       
+ The euphoria of a surprise birthday celebration.     ,euphoria surpris birthday celebr,0.0,0.0,neutral, Euphoria      
+ Contentment in the simplicity of a home-cooked meal. ,content simplic home cook meal,0.0,0.0,neutral, Contentment   
+ Serenity found in the melody of a peaceful piano.    ,seren found melodi peac piano,0.0,0.0,neutral, Serenity      
+ Gratitude for the supportive community around me.    ,gratitud support commun around me,0.0,0.0,neutral, Gratitude     
+ Hopeful about the prospects of a new business venture.,hope about prospect new busi ventur,0.13636363636363635,0.45454545454545453,positive, Hope          
+ Empowerment through mentoring and guiding others.    ,empower through mentor guid other,-0.125,0.375,negative, Empowerment   
+ Compassion shown through acts of kindness in the community.,compass shown through act kind commun,0.6,0.9,positive, Compassion
+ Tenderness in a heartfelt message to a loved one.    ,tender heartfelt messag to love one,0.25,0.8,positive, Tenderness    
+ Arousal of excitement before a much-awaited trip.    ,arous excit befor much await trip,0.2,0.2,positive, Arousal       
+ Enthusiasm for a new artistic project in the works.  ,enthusiasm new artist project work,0.13636363636363635,0.45454545454545453,positive, Enthusiasm    
+ Feeling a sense of fulfillment after helping others. ,feel sens fulfil after help other,-0.125,0.375,negative, Fulfillment   
+ Reverence for the historical significance of a landmark.,rever histor signific landmark,0.0,0.0,neutral, Reverence 
+ Elation after achieving a fitness milestone.         ,elat after achiev fit mileston,0.4,0.4,positive, Elation       
+ The euphoria of a successful product launch.         ,euphoria success product launch,0.3,0.0,positive, Euphoria      
+ Contentment in the embrace of a loved one.           ,content embrac love one,0.5,0.6,positive, Contentment   
+ Serenity found in the beauty of a sunset by the sea.  ,seren found beauti sunset by sea,0.0,0.0,neutral, Serenity      
+ Gratitude for the small joys that each day brings.   ,gratitud small joy that day bring,0.275,0.30000000000000004,positive, Gratitude     
+ Hopeful about the potential for personal growth.      ,hope about potenti person growth,0.0,0.0,neutral, Hope          
+ Empowerment through learning a new skill.            ,empower through learn new skill,0.13636363636363635,0.45454545454545453,positive, Empowerment   
+ Compassion in volunteering for a local charity.       ,compass volunt local chariti,0.0,0.0,neutral, Compassion    
+ Tenderness in a quiet moment shared with a pet.      ,tender quiet moment share pet,0.0,0.3333333333333333,neutral, Tenderness    
+ Arousal of excitement for an upcoming festival.       ,arous excit upcom festiv,0.0,0.0,neutral, Arousal       
+ Enthusiasm for a DIY home improvement project.       ,enthusiasm diy home improv project,0.0,0.0,neutral, Enthusiasm    
+ Fulfillment in completing a challenging puzzle.      ,fulfil complet challeng puzzl,0.0,0.0,neutral, Fulfillment   
+ Reverence for the wonders of nature on a hiking trail.,rever wonder natur hike trail,0.0,0.0,neutral, Reverence 
+ Elation after a surprise reunion with a childhood friend.,elat after surpris reunion childhood friend,0.0,0.0,neutral, Elation   
+ Suffering from despair after another setback.      ,suffer despair after anoth setback,0.0,0.0,neutral, Despair         
+" Overwhelmed by grief, missing a loved one dearly.  ",overwhelm by grief miss love one dearli,-0.15000000000000002,0.4,negative, Grief           
+ Loneliness creeps in as the night grows colder.    ,loneli creep as night grow colder,0.0,0.0,neutral, Loneliness      
+ Jealousy consumes me as I witness others' success. ,jealousi consum me as i wit other success,0.0875,0.1875,positive, Jealousy        
+ Resentment building up over past betrayals.        ,resent build past betray,-0.25,0.25,negative, Resentment      
+ Frustration mounts as obstacles block my path.     ,frustrat mount as obstacl block my path,0.0,0.0,neutral, Frustration     
+" Boredom sets in, the day feels endlessly dull.     ",boredom set day feel endlessli dull,-0.2916666666666667,0.5,negative, Boredom         
+" Anxiety grips my heart, worry clouds my thoughts.  ",anxieti grip my heart worri cloud my thought,0.0,0.0,neutral, Anxiety         
+ Intimidation by the unknown future ahead.          ,intimid by unknown futur ahead,-0.1,0.6,negative, Intimidation    
+ Helplessness sinks in as challenges pile up.       ,helpless sink as challeng pile,0.0,0.0,neutral, Helplessness    
+ Envy eats away at me as I see others' prosperity.  ,envi eat away me as i see other prosper,-0.125,0.375,negative, Envy            
+ Regret over missed opportunities haunts my thoughts.,regret miss opportun haunt my thought,0.0,0.0,neutral, Regret         
+ Disgust at the sight of injustice and cruelty.     ,disgust sight injustic cruelti,0.0,0.0,neutral, Disgust         
+" Drowning in despair, hope slipping through my fingers.",drown despair hope slip through my finger,0.0,0.0,neutral, Despair      
+" Grief weighs heavy, tears a constant companion.    ",grief weigh heavi tear constant companion,-0.4,0.26666666666666666,negative, Grief           
+" Loneliness in a crowded room, a silent cry for connection.",loneli crowd room silent cri connect,0.0,0.1,neutral, Loneliness 
+" Jealousy gnaws at my confidence, a toxic emotion.  ",jealousi gnaw my confid toxic emot,0.0,0.0,neutral, Jealousy        
+" Resentment festers, poisoning relationships.       ",resent fester poison relationship,0.0,0.0,neutral, Resentment      
+" Frustration boils over, a volcanic eruption of emotions.",frustrat boil volcan erupt emot,0.0,0.0,neutral, Frustration 
+" Boredom settles like dust, life feels mundane.     ",boredom settl like dust life feel mundan,0.0,0.0,neutral, Boredom         
+" Anxiety grips my chest, a relentless grip on my thoughts.",anxieti grip my chest relentless grip my thought,0.0,0.0,neutral, Anxiety   
+" Intimidation by the challenges ahead, fear takes hold.",intimid by challeng ahead fear take hold,0.0,0.0,neutral, Intimidation 
+" Helplessness engulfs me, drowning in a sea of problems.",helpless engulf me drown sea problem,0.0,0.0,neutral, Helplessness 
+" Envy poisons my thoughts, coveting others' success.",envi poison my thought covet other success,0.0875,0.1875,positive, Envy            
+ Regret for decisions that led to a painful present.,regret decis that led to pain present,0.0,0.0,neutral, Regret         
+ Disgust at the corruption that stains society.     ,disgust corrupt that stain societi,-0.5,1.0,negative, Disgust         
+" Sinking in despair, each day darker than the last. ",sink despair day darker last,0.0,0.06666666666666667,neutral, Despair         
+" Grief overwhelms, a storm of emotions within.      ",grief overwhelm storm emot within,-0.8,0.2,negative, Grief           
+" Loneliness echoes in empty spaces, yearning for connection.",loneli echo empti space yearn connect,0.0,0.0,neutral, Loneliness 
+" Jealousy poisons my thoughts, resentment brewing within.",jealousi poison my thought resent brew within,0.0,0.0,neutral, Jealousy    
+" Resentment festers, a wound that refuses to heal.  ",resent fester wound that refus to heal,0.0,0.0,neutral, Resentment      
+" Frustration escalates, a thunderstorm of emotions. ",frustrat escal thunderstorm emot,0.0,0.0,neutral, Frustration     
+" Boredom lingers, a stagnant pool of indifference.  ",boredom linger stagnant pool indiffer,0.0,0.0,neutral, Boredom         
+" Embarking on a journey of discovery, fueled by curiosity and a thirst for knowledge. ",embark journey discoveri fuel by curios thirst knowledg,0.0,0.0,neutral, Curiosity       
+" Lost in the vast sea of information, an indifferent wave in the digital ocean. ",lost vast sea inform indiffer wave digit ocean,0.0,1.0,neutral, Indifference    
+" The complex puzzle of life leaves me in a state of perpetual confusion, seeking answers in the chaos. ",complex puzzl life leav me state perpetu confus seek answer chao,-0.3,0.4,negative, Confusion       
+" A numbness settles over me, a shield against the overwhelming emotions life throws my way. ",numb settl me shield against overwhelm emot life throw my way,-0.6,1.0,negative, Numbness        
+" Gazing at the sunset, a melancholic longing for moments that slip through the fingers of time. ",gaze sunset melanchol long moment that slip through finger time,-0.05,0.4,neutral, Melancholy      
+" Revisiting old photographs, caught in the embrace of nostalgia's bittersweet symphony. ",revisit old photograph caught embrac nostalgia s bittersweet symphoni,0.1,0.2,positive, Nostalgia       
+" Torn between conflicting emotions, an ambivalence that paints my decisions in shades of uncertainty. ",torn between conflict emot ambival that paint my decis shade uncertainti,0.0,0.0,neutral, Ambivalence     
+" Embracing the ebb and flow of life, finding acceptance in the dance of existence. ",embrac ebb flow life find accept danc exist,0.0,0.0,neutral, Acceptance      
+" Facing challenges head-on, a determination that fuels the fire within to achieve the impossible. ",face challeng head determin that fuel fire within to achiev imposs,0.0,0.0,neutral, Determination   
+" Serenity found in the stillness of nature, a tranquil retreat from the chaos of the modern world. ",seren found still natur tranquil retreat chao modern world,0.2,0.3,positive, Serenity        
+" Curiosity leading me down the rabbit hole of knowledge, a perpetual student in life's classroom. ",curios lead me rabbit hole knowledg perpetu student life s classroom,0.0,0.0,neutral, Curiosity       
+" Floating through the day with an air of indifference, detached from the mundane happenings around. ",float through day air indiffer detach mundan happen around,0.0,0.0,neutral, Indifference    
+" Entangled in the web of thoughts, confusion reigning as I navigate the labyrinth of ideas. ",entangl web thought confus reign as i navig labyrinth idea,0.0,0.0,neutral, Confusion       
+" Numb to the chaos, emotions locked away, a stoic facade concealing the inner turmoil. ",numb to chao emot lock away stoic facad conceal inner turmoil,-0.3,0.5833333333333334,negative, Numbness        
+" Melancholy whispers in the breeze, a silent conversation with the echoes of forgotten dreams. ",melancholi whisper breez silent convers echo forgotten dream,0.0,0.1,neutral, Melancholy      
+" Stumbling upon an old journal, nostalgia flooding in waves, carrying me to moments long gone. ",stumbl upon old journal nostalgia flood wave carri me to moment long gone,0.025,0.30000000000000004,neutral, Nostalgia       
+" A tapestry of conflicting feelings, weaving through uncertainty, caught in the threads of ambivalence. ",tapestri conflict feel weav through uncertainti caught thread ambival,0.0,0.0,neutral, Ambivalence     
+" Embracing the flaws, finding acceptance in imperfection, a journey towards self-love. ",embrac flaw find accept imperfect journey toward self love,0.5,0.6,positive, Acceptance      
+" Determination burning like a wildfire, overcoming obstacles, turning dreams into reality. ",determin burn like wildfir overcom obstacl turn dream realiti,0.0,0.0,neutral, Determination   
+" Tranquil moments by the ocean, serenity washing over, a peaceful retreat within the waves' embrace. ",tranquil moment by ocean seren wash peac retreat within wave embrac,0.0,0.0,neutral, Serenity        
+" Exploring new horizons with the spark of curiosity, an adventurer in the vast landscape of knowledge. ",explor new horizon spark curios adventur vast landscap knowledg,0.06818181818181818,0.7272727272727273,positive, Curiosity       
+" Drifting through the day with a nonchalant demeanor, embracing the art of indifference. ",drift through day nonchal demeanor embrac art indiffer,0.0,0.0,neutral, Indifference    
+" Wrestling with thoughts, a perplexed mind lost in the labyrinth of life's complexities. ",wrestl thought perplex mind lost labyrinth life s complex,-0.3,0.4,negative, Confusion       
+" Immersed in a state of emotional numbness, a shield against the storm of daily struggles. ",immers state emot numb shield against storm daili struggl,-0.6,1.0,negative, Numbness        
+" A melancholic symphony playing in the background, the soundtrack of a wistful heart. ",melanchol symphoni play background soundtrack wist heart,0.0,0.0,neutral, Melancholy      
+" Flipping through the pages of an old yearbook, nostalgia painting smiles and tears on my face. ",flip through page old yearbook nostalgia paint smile tear my face,0.2,0.15000000000000002,positive, Nostalgia       
+" Torn between opposing emotions, an ambivalence that colors my decisions with shades of uncertainty. ",torn between oppos emot ambival that color my decis shade uncertainti,0.0,0.0,neutral, Ambivalence     
+" Embracing life's imperfections, finding acceptance in the journey, scars and all. ",embrac life s imperfect find accept journey scar,0.0,0.0,neutral, Acceptance      
+" A fiery determination burning within, fueled by the vision of reaching unparalleled heights. ",fieri determin burn within fuel by vision reach unparallel height,0.0,0.0,neutral, Determination   
+" Basking in the serenity of a quiet forest, where the whispers of nature bring peace to the soul. ",bask seren quiet forest whisper natur bring peac to soul,0.0,0.3333333333333333,neutral, Serenity        
+" Indifferent to the noise of the world, a silent observer in the midst of life's cacophony. ",indiffer to nois world silent observ midst life s cacophoni,0.0,0.1,neutral, Indifference    
+" Navigating through the labyrinth of thoughts, confusion a constant companion in the maze of ideas. ",navig through labyrinth thought confus constant companion maze idea,0.0,0.3333333333333333,neutral, Confusion       
+" An impenetrable numbness shields me from the emotional storms, a fortress of stoic resilience. ",impenetr numb shield me emot storm fortress stoic resili,-0.6,1.0,negative, Numbness        
+" Melancholy painting the world in hues of nostalgia, a canvas of bittersweet memories. ",melancholi paint world hue nostalgia canva bittersweet memori,0.0,0.0,neutral, Melancholy      
+" A journey into the past, flipping through the pages of an old diary, nostalgia taking the lead. ",journey past flip through page old diari nostalgia take lead,-0.075,0.225,negative, Nostalgia       
+" Ambivalence clouding decisions, caught in the crossroads of conflicting emotions. ",ambival cloud decis caught crossroad conflict emot,0.0,0.0,neutral, Ambivalence     
+" Embracing imperfections, finding acceptance in the mosaic of life's beautiful chaos. ",embrac imperfect find accept mosaic life s beauti chao,0.0,0.0,neutral, Acceptance      
+" Determination as the driving force, propelling me forward on the path to extraordinary achievements. ",determin as drive forc propel me forward path to extraordinari achiev,0.0,0.0,neutral, Determination   
+" Seeking serenity in the melody of raindrops, a tranquil escape from the noise of everyday life. ",seek seren melodi raindrop tranquil escap nois everyday life,-0.2,0.6,negative, Serenity        
+" Curiosity driving the exploration of the unknown, a seeker of knowledge in uncharted territories. ",curios drive explor unknown seeker knowledg unchart territori,-0.1,0.6,negative, Curiosity       
+" Drifting through the day with an air of nonchalance, indifferent to the trivialities of life. ",drift through day air nonchal indiffer to trivial life,0.0,0.0,neutral, Indifference    
+" Lost in the labyrinth of thoughts, confusion casting shadows on the quest for clarity. ",lost labyrinth thought confus cast shadow quest clariti,0.0,0.0,neutral, Confusion       
+" Wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence. ",wrap cloak emot numb shield against storm life s turbul,-0.6,1.0,negative, Numbness        
+" Melancholy as a companion, painting the canvas of life with the brushstrokes of wistful yearning. ",melancholi as companion paint canva life brushstrok wist yearn,0.0,0.0,neutral, Melancholy      
+" Leafing through the pages of an old photo album, nostalgia weaving tales of laughter and tears. ",leaf through page old photo album nostalgia weav tale laughter tear,0.1,0.2,positive, Nostalgia       
+" Ambivalence in the air, caught between the crossroads of conflicting emotions and decisions. ",ambival air caught between crossroad conflict emot decis,0.0,0.0,neutral, Ambivalence     
+" Embracing the beauty in imperfections, finding acceptance in the mosaic of life's unpredictable art. ",embrac beauti imperfect find accept mosaic life s unpredict art,0.0,0.0,neutral, Acceptance      
+" Determination ablaze, forging a path through challenges, sculpting dreams into tangible realities. ",determin ablaz forg path through challeng sculpt dream tangibl realiti,0.0,0.0,neutral, Determination   
+" Immerse in the serenity of a moonlit night, where the quiet whispers of nature bring peace to the soul. ",immers seren moonlit night quiet whisper natur bring peac to soul,0.0,0.3333333333333333,neutral, Serenity        
+" Fueled by curiosity, venturing into uncharted realms, a fearless explorer of the mysteries of the world. ",fuel by curios ventur unchart realm fearless explor mysteri world,0.0,0.0,neutral, Curiosity       
+"Wrapped in the cloak of emotional numbness, a shield against the storms of life's turbulence. ",wrap cloak emot numb shield against storm life s turbul,-0.6,1.0,negative, Numbness 
+" Dancing through life with the exuberance of a carefree spirit, embracing joy and zest at every turn. ",danc through life exuber carefre spirit embrac joy zest everi turn,0.8,0.2,positive, Zest 
+" Basking in the golden glow of contentment, a serene river flowing through the landscape of the heart. ",bask golden glow content seren river flow through landscap heart,0.3,0.5,positive, Contentment 
+" Gazing towards the horizon with hopeful eyes, painting a canvas of dreams illuminated by the sun of optimism. ",gaze toward horizon hope eye paint canva dream illumin by sun optim,0.0,0.0,neutral, Hopeful 
+" Standing tall, proud as an oak, the branches of achievement reaching towards the sky of accomplishment. ",stand tall proud as oak branch achiev reach toward sky accomplish,0.8,1.0,positive, Proud 
+" A heart overflowing with gratitude, a garden where appreciation blooms in the soil of kindness and connection. ",heart overflow gratitud garden appreci bloom soil kind connect,0.6,0.9,positive, Grateful 
+" Extending a hand, empathetic threads weaving a tapestry of understanding, embracing the joys and sorrows of others. ",extend hand empathet thread weav tapestri understand embrac joy sorrow other,0.3375,0.2875,positive, Empathetic 
+" Compassionate clouds, heavy with care, showering empathy on the parched grounds of human suffering. ",compassion cloud heavi care shower empathi parch ground human suffer,0.0,0.1,neutral, Compassionate 
+" Playfully dancing in the rain of laughter, a whimsical spirit twirling in the puddles of joy and lightheartedness. ",play danc rain laughter whimsic spirit twirl puddl joy lighthearted,0.8,0.2,positive, Playful 
+" Soaring on the wings of a free spirit, unburdened by the chains of conformity, painting the sky with independence. ",soar wing free spirit unburden by chain conform paint sky independ,0.4,0.8,positive, Free-spirited 
+" Bathed in the glow of inspiration, a creative phoenix rising from the ashes of ordinary thoughts to explore new realms. ",bath glow inspir creativ phoenix rise ash ordinari thought to explor new realm,0.13636363636363635,0.45454545454545453,positive, Inspired 
+" Navigating the sea of hope, sailing towards the sunrise of possibilities, confident in the ship of positive anticipation. ",navig sea hope sail toward sunris possibl confid ship posit anticip,0.0,0.0,neutral, Hopeful 
+" Striding with confidence, footprints of self-assuredness imprinted on the sands of challenges conquered and victories claimed. ",stride confid footprint self assured imprint sand challeng conquer victori claim,0.0,0.0,neutral, Confident 
+" Lost in the symphony of the night, a moonlit serenade that whispers tales of wanderlust and moonlit dreams. ",lost symphoni night moonlit serenad that whisper tale wanderlust moonlit dream,0.0,0.0,neutral, Serenity 
+" Unveiling the layers of curiosity, a labyrinth of questions leading to the treasure troves of undiscovered knowledge. ",unveil layer curios labyrinth question lead to treasur trove undiscov knowledg,0.0,0.0,neutral, Curiosity 
+" In the embrace of the autumn breeze, leaves of ambivalence dancing in a waltz between choices and uncertainties. ",embrac autumn breez leav ambival danc waltz between choic uncertainti,0.0,0.0,neutral, Ambivalence 
+" Gratitude as a guiding star, navigating the constellation of blessings in the vast universe of life's precious moments. ",gratitud as guid star navig constel bless vast univers life s preciou moment,0.0,1.0,neutral, Grateful 
+" With a zestful heart, sprinting through fields of enthusiasm, chasing sunbeams and laughter in the meadows of joy. ",zest heart sprint through field enthusiasm chase sunbeam laughter meadow joy,0.8,0.2,positive, Zest 
+" A compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections. ",compassion rain tear empathi fall gentli nurtur seed kind garden human connect,0.3,0.5,positive, Compassionate 
+" Proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success. ",proudli scale peak achiev mountain conquer challeng plant flag success,0.3,0.0,positive, Proud 
+" Embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow. ",embrac by hope dawn garden sow seed optim tend to bloom brighter tomorrow,0.0,0.0,neutral, Hopeful 
+" A playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere. ",play escapad carniv life carousel laughter cotton candi dream swirl joyou atmospher,0.0,0.0,neutral, Playful 
+" Floating on clouds of inspiration, an artist painting the sky with strokes of creativity, creating a masterpiece of dreams. ",float cloud inspir artist paint sky stroke creativ creat masterpiec dream,0.0,0.0,neutral, Inspired 
+" Navigating the river of contentment, a serene boat cruise through the tranquil waters of inner peace and acceptance. ",navig river content seren boat cruis through tranquil water inner peac accept,0.0,0.16666666666666666,neutral, Contentment 
+" With empathy as a lantern, wandering through the dark alleys of sorrow, illuminating the path with compassion and care. ",empathi as lantern wander through dark alley sorrow illumin path compass care,-0.15,0.4,negative, Empathetic 
+" A free spirit soaring on the wings of dreams, leaving trails of independence in the azure sky of boundless possibilities. ",free spirit soar wing dream leav trail independ azur sky boundless possibl,0.1,0.75,positive, Free-spirited 
+" Bathed in the golden hues of gratefulness, a sunset of appreciation casting its warm glow on the landscapes of the heart. ",bath golden hue grate sunset appreci cast it warm glow landscap heart,0.44999999999999996,0.55,positive, Grateful 
+" Confident strides in the dance of life, a ballroom where self-assuredness leads, twirling through challenges with grace. ",confid stride danc life ballroom self assured lead twirl through challeng grace,0.0,0.0,neutral, Confident 
+" Hopeful whispers of wind, carrying the promises of a brighter tomorrow, a symphony of optimism in the air of possibilities. ",hope whisper wind carri promis brighter tomorrow symphoni optim air possibl,0.0,0.0,neutral, Hopeful 
+" Playfully juggling responsibilities, a circus performer balancing the acts of work and joy, tossing laughter into the air. ",play juggl respons circu perform balanc act work joy toss laughter air,0.8,0.2,positive, Playful 
+" Whispering tales of inspiration to the stars, a storyteller crafting constellations from the threads of imagination. ",whisper tale inspir to star storytel craft constel thread imagin,0.0,0.0,neutral, Inspired 
+" Charting a course through the waves of hopeful anticipation, a sailor steering towards the shores of dreams yet unexplored. ",chart cours through wave hope anticip sailor steer toward shore dream yet unexplor,0.0,0.0,neutral, Hopeful 
+" A compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections. ",compassion rain tear empathi fall gentli nurtur seed kind garden human connect,0.3,0.5,positive, Compassionate 
+" Proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success. ",proudli scale peak achiev mountain conquer challeng plant flag success,0.3,0.0,positive, Proud 
+" Embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow. ",embrac by hope dawn garden sow seed optim tend to bloom brighter tomorrow,0.0,0.0,neutral, Hopeful 
+" A playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere. ",play escapad carniv life carousel laughter cotton candi dream swirl joyou atmospher,0.0,0.0,neutral, Playful 
+" Floating on clouds of inspiration, an artist painting the sky with strokes of creativity, creating a masterpiece of dreams. ",float cloud inspir artist paint sky stroke creativ creat masterpiec dream,0.0,0.0,neutral, Inspired 
+" Navigating the river of contentment, a serene boat cruise through the tranquil waters of inner peace and acceptance. ",navig river content seren boat cruis through tranquil water inner peac accept,0.0,0.16666666666666666,neutral, Contentment 
+" With empathy as a lantern, wandering through the dark alleys of sorrow, illuminating the path with compassion and care. ",empathi as lantern wander through dark alley sorrow illumin path compass care,-0.15,0.4,negative, Empathetic 
+" A free spirit soaring on the wings of dreams, leaving trails of independence in the azure sky of boundless possibilities. ",free spirit soar wing dream leav trail independ azur sky boundless possibl,0.1,0.75,positive, Free-spirited 
+" Bathed in the golden hues of gratefulness, a sunset of appreciation casting its warm glow on the landscapes of the heart. ",bath golden hue grate sunset appreci cast it warm glow landscap heart,0.44999999999999996,0.55,positive, Grateful 
+" Confident strides in the dance of life, a ballroom where self-assuredness leads, twirling through challenges with grace. ",confid stride danc life ballroom self assured lead twirl through challeng grace,0.0,0.0,neutral, Confident 
+" Hopeful whispers of wind, carrying the promises of a brighter tomorrow, a symphony of optimism in the air of possibilities. ",hope whisper wind carri promis brighter tomorrow symphoni optim air possibl,0.0,0.0,neutral, Hopeful 
+" Playfully juggling responsibilities, a circus performer balancing the acts of work and joy, tossing laughter into the air. ",play juggl respons circu perform balanc act work joy toss laughter air,0.8,0.2,positive, Playful 
+" Whispering tales of inspiration to the stars, a storyteller crafting constellations from the threads of imagination. ",whisper tale inspir to star storytel craft constel thread imagin,0.0,0.0,neutral, Inspired 
+" Charting a course through the waves of hopeful anticipation, a sailor steering towards the shores of dreams yet unexplored. ",chart cours through wave hope anticip sailor steer toward shore dream yet unexplor,0.0,0.0,neutral, Hopeful 
+" A compassionate rain, tears of empathy falling gently, nurturing the seeds of kindness in the garden of human connections. ",compassion rain tear empathi fall gentli nurtur seed kind garden human connect,0.3,0.5,positive, Compassionate 
+" Proudly scaling the peaks of achievement, a mountaineer conquering challenges and planting the flag of success. ",proudli scale peak achiev mountain conquer challeng plant flag success,0.3,0.0,positive, Proud 
+" Embraced by the hopeful dawn, a gardener sowing seeds of optimism, tending to the blooms of a brighter tomorrow. ",embrac by hope dawn garden sow seed optim tend to bloom brighter tomorrow,0.0,0.0,neutral, Hopeful 
+" A playful escapade in the carnival of life, carousel laughter and cotton candy dreams swirling in the joyous atmosphere. ",play escapad carniv life carousel laughter cotton candi dream swirl joyou atmospher,0.0,0.0,neutral, Playful 
+" Drowning in the abyss of despair, a heart shattered into fragments, lost in the echoing silence of hopelessness. ",drown abyss despair heart shatter fragment lost echo silenc hopeless,0.0,0.0,neutral, Despair 
+" Bitterness festering like a venomous vine, entwining the soul in a web of resentment, poisoning the garden of peace. ",bitter fester like venom vine entwin soul web resent poison garden peac,-0.1,0.5,negative, Bitterness 
+" Wandering through the desert of loneliness, each step a heavy sigh, mirages of connection shimmering but never materializing. ",wander through desert loneli step heavi sigh mirag connect shimmer never materi,0.0,0.0,neutral, Loneliness 
+" Yearning for a touch that's not there, echoes of a distant warmth haunting the heart in the cold embrace of solitude. ",yearn touch that s echo distant warmth haunt heart cold embrac solitud,-0.35,0.675,negative, Yearning 
+" Eyes wide open in the night, fearful shadows dancing on the walls, the mind a prisoner of imagined horrors. ",eye wide open night fear shadow danc wall mind prison imagin horror,-0.05,0.45,neutral, Fearful 
+" Apprehensive steps on the tightrope of uncertainty, a balancing act where the fall seems inevitable, anxiety a constant companion. ",apprehens step tightrop uncertainti balanc act fall seem inevit anxieti constant companion,0.0,0.3333333333333333,neutral, Apprehensive 
+" Overwhelmed by the weight of the world, Atlas with trembling shoulders, each responsibility a boulder in the landscape of exhaustion. ",overwhelm by weight world atla trembl shoulder respons boulder landscap exhaust,0.0,0.0,neutral, Overwhelmed 
+" Jealousy, a green-eyed monster, lurking in the shadows, casting a dark cloud over the sunshine of others' success. ",jealousi green eye monster lurk shadow cast dark cloud sunshin other success,-0.04375,0.26875,neutral, Jealous 
+" Devastated by the storm of betrayal, the wreckage of trust scattered like debris, a heart torn by the winds of broken promises. ",devast by storm betray wreckag trust scatter like debri heart torn by wind broken promis,-0.4,0.4,negative, Devastated 
+" Frustrated fingers tapping on the keyboard, a symphony of annoyance composing an unsolvable puzzle of unmet expectations. ",frustrat finger tap keyboard symphoni annoy compos unsolv puzzl unmet expect,0.0,0.0,neutral, Frustrated 
+" Envious eyes fixated on the gilded prize, a heartache fueled by the painful desire for possessions that seem forever out of reach. ",enviou eye fixat gild prize heartach fuel by pain desir possess that seem forev out reach,0.0,0.0,neutral, Envious 
+" Dismissive glances, a fortress built with indifference, walls impenetrable to the pleas of understanding and recognition. ",dismiss glanc fortress built indiffer wall impenetr to plea understand recognit,0.0,0.0,neutral, Dismissive 
+" Shattered dreams lie on the floor like fragments of glass, a mosaic of disappointment crafted by the hands of frustration. ",shatter dream lie floor like fragment glass mosaic disappoint craft by hand frustrat,0.0,0.0,neutral, Frustrated 
+" Loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne. ",loneli silent companion night echo chamber solitud heart s solitari nocturn,0.0,0.1,neutral, Loneliness 
+" Fearful whispers in the dark, the mind haunted by the specter of the unknown, shadows dancing to the rhythm of anxiety's tune. ",fear whisper dark mind haunt by specter unknown shadow danc to rhythm anxieti s tune,-0.125,0.5,negative, Fearful 
+" Bitterness, a bitter aftertaste lingering on the tongue, each word a reminder of wounds that refuse to heal with the passing of time. ",bitter bitter aftertast linger tongu word remind wound that refus to heal pass time,-0.1,0.5,negative, Bitterness 
+" Overwhelmed by the cacophony of expectations, a drowning soul in the tempest of pressure, struggling to stay afloat. ",overwhelm by cacophoni expect drown soul tempest pressur struggl to stay afloat,0.0,0.1,neutral, Overwhelmed 
+" Jealousy, a venom that seeps through the veins, poisoning the heart and turning it into a breeding ground for discontent. ",jealousi venom that seep through vein poison heart turn it breed ground discont,0.0,0.0,neutral, Jealous 
+" Devastated by the revelation of betrayal, the trust shattered like fragile glass, leaving shards of pain in its wake. ",devast by revel betray trust shatter like fragil glass leav shard pain it wake,0.0,0.0,neutral, Devastated 
+" Frustrated attempts to mend a broken connection, the threads of understanding slipping through the fingers like grains of sand. ",frustrat attempt to mend broken connect thread understand slip through finger like grain sand,-0.4,0.4,negative, Frustrated 
+" Envious gazes cast upon the podium of success, a bitter pill swallowed, the taste lingering as a constant reminder of unattained heights. ",enviou gaze cast upon podium success bitter pill swallow tast linger as constant remind unattain height,0.06666666666666667,0.27777777777777773,positive, Envious 
+" Dismissive gestures, a curtain drawn to shield the vulnerability, a stage where emotions take a backseat to the performance of indifference. ",dismiss gestur curtain drawn to shield vulner stage emot take backseat to perform indiffer,0.0,0.0,neutral, Dismissive 
+" Despair like a heavy fog, enveloping every thought, blurring the path ahead, a journey in the labyrinth of utter hopelessness. ",despair like heavi fog envelop everi thought blur path ahead journey labyrinth utter hopeless,0.0,1.0,neutral, Despair 
+" Bitterness, a bitter chill in the air, freezing moments into icicles of resentment that dangle precariously over the landscape of memory. ",bitter bitter chill air freez moment icicl resent that dangl precari landscap memori,-0.1,0.5,negative, Bitterness 
+" Loneliness, a solitary moon in a starless sky, casting a cold glow on the landscape of isolation, where echoes bounce in empty spaces. ",loneli solitari moon starless sky cast cold glow landscap isol echo bounc empti space,-0.6,1.0,negative, Loneliness 
+" Yearning for the warmth of a vanished sun, a heartache painted in the hues of a sunset that never graced the horizon. ",yearn warmth vanish sun heartach paint hue sunset that never grace horizon,0.0,0.0,neutral, Yearning 
+" Fearful eyes scanning the shadows, a prisoner of the night, terrorized by the lurking monsters born from the mind's darkest corners. ",fear eye scan shadow prison night terror by lurk monster born mind s darkest corner,0.0,0.0,neutral, Fearful 
+" Apprehensive whispers in the wind, a forecast of uncertainty, the mind's weather vane spinning wildly in the storm of doubt. ",apprehens whisper wind forecast uncertainti mind s weather vane spin wildli storm doubt,0.0,0.0,neutral, Apprehensive 
+" Overwhelmed by the maze of expectations, a minotaur of pressure lurking in the labyrinth, waiting to devour the spirit of resilience. ",overwhelm by maze expect minotaur pressur lurk labyrinth wait to devour spirit resili,0.0,0.0,neutral, Overwhelmed 
+" Jealousy, a festering wound, the pain intensifying with each glance at the garden of others' achievements, blooming beyond the fence. ",jealousi fester wound pain intensifi glanc garden other achiev bloom beyond fenc,-0.125,0.375,negative, Jealous 
+" Devastated, a heart in ruins, the echoes of shattered dreams reverberating in the chambers, a requiem for what once was whole. ",devast heart ruin echo shatter dream reverber chamber requiem what wa whole,0.2,0.4,positive, Devastated 
+" Frustrated attempts to untangle the knot of confusion, the threads of understanding slipping further into the labyrinth of miscommunication. ",frustrat attempt to untangl knot confus thread understand slip labyrinth miscommun,0.0,0.0,neutral, Frustrated 
+" Envious eyes locked on the treasure chest of opportunities, a heartache fueled by the desire for keys that seem forever elusive. ",enviou eye lock treasur chest opportun heartach fuel by desir key that seem forev elus,0.0,1.0,neutral, Envious 
+" Dismissive gestures, a curtain drawn to shield the vulnerability, a stage where emotions take a backseat to the performance of indifference. ",dismiss gestur curtain drawn to shield vulner stage emot take backseat to perform indiffer,0.0,0.0,neutral, Dismissive 
+" Shattered dreams lie on the floor like fragments of glass, a mosaic of disappointment crafted by the hands of frustration. ",shatter dream lie floor like fragment glass mosaic disappoint craft by hand frustrat,0.0,0.0,neutral, Frustrated 
+" Loneliness, a silent companion in the night, the only echo in the chamber of solitude, a heart's solitary nocturne. ",loneli silent companion night echo chamber solitud heart s solitari nocturn,0.0,0.1,neutral, Loneliness 
+Awe-struck by the breathtaking sunrise over the mountains.      ,awe struck by breathtak sunris mountain,0.0,0.0,neutral, Awe           
+Navigating through the challenges with determination.          ,navig through challeng determin,0.0,0.0,neutral, Determination 
+Nostalgia hits while flipping through an old photo album.     ,nostalgia hit flip through old photo album,0.1,0.2,positive, Nostalgia      
+Thrilled to witness the grandeur of a cultural festival.       ,thrill to wit grandeur cultur festiv,0.0,0.0,neutral, Thrill        
+Calmness found in the rhythm of raindrops on the windowpane.   ,calm found rhythm raindrop windowpan,0.30000000000000004,0.75,positive, Calmness      
+Overwhelmed by the support received during a personal challenge.,overwhelm by support receiv dure person challeng,0.0,0.0,neutral, Overwhelmed   
+Excitement builds as the countdown to a long-awaited vacation begins. ,excit build as countdown to long await vacat begin,-0.05,0.4,neutral, Excitement 
+"Reflecting on life's journey, grateful for the lessons learned. ",reflect life s journey grate lesson learn,0.0,0.0,neutral, Gratitude   
+Bittersweet emotions arise while bidding farewell to a dear friend. ,bittersweet emot aris bid farewel to dear friend,0.0,0.0,neutral, Bittersweet 
+Curiosity sparked by exploring a mysterious ancient ruin.      ,curios spark by explor mysteri ancient ruin,0.0,0.0,neutral, Curiosity     
+Admiration for the intricate details of a handcrafted masterpiece. ,admir intric detail handcraft masterpiec,0.0,0.0,neutral, Admiration    
+Overjoyed by the warmth of a cozy fireplace on a winter evening.   ,overjoy by warmth cozi fireplac winter even,0.0,0.0,neutral, Overjoyed     
+Inspiration strikes while observing the colors of a vibrant sunset.,inspir strike observ color vibrant sunset,0.16666666666666666,0.3333333333333333,positive, Inspiration   
+Motivated to achieve fitness goals after an invigorating workout.  ,motiv to achiev fit goal after invigor workout,0.4,0.4,positive, Motivation    
+Gratitude for the simple joys found in a cup of morning coffee.    ,gratitud simpl joy found cup morn coffe,0.8,0.2,positive, Gratitude     
+Feeling empowered after conquering a challenging hiking trail.     ,feel empow after conquer challeng hike trail,0.0,0.0,neutral, Empowerment   
+Amused by the antics of playful kittens during playtime.           ,amus by antic play kitten dure playtim,0.0,0.0,neutral, Amusement     
+Contemplating life's mysteries under the starry night sky.         ,contempl life s mysteri starri night sky,0.0,0.0,neutral, Contemplation 
+Joyful reunion with long-lost friends after years of separation.   ,joy reunion long lost friend after year separ,0.375,0.30000000000000004,positive, JoyfulReunion 
+Excitement builds while preparing for a surprise celebration.     ,excit build prepar surpris celebr,0.0,0.0,neutral, Excitement    
+Satisfaction derived from successfully completing a DIY project.  ,satisfact deriv success complet diy project,0.3,0.0,positive, Satisfaction  
+Feeling blessed for the supportive community in times of need.    ,feel bless support commun time need,0.0,0.0,neutral, Blessed       
+Captivated by the serenity of a tranquil garden in full bloom.     ,captiv by seren tranquil garden full bloom,0.35,0.55,positive, Serenity      
+Anticipation for an upcoming adventure in an exotic destination.   ,anticip upcom adventur exot destin,0.0,0.0,neutral, Anticipation  
+Reflecting on personal growth achieved through life experiences.  ,reflect person growth achiev through life experi,0.0,0.0,neutral, Reflection    
+Nostalgic memories flood in while revisiting childhood favorites. ,nostalg memori flood revisit childhood favorit,0.0,0.0,neutral, Nostalgia     
+Appreciation for the vibrant culture experienced during travel.   ,appreci vibrant cultur experienc dure travel,0.16666666666666666,0.3333333333333333,positive, Appreciation  
+Confidence soars after overcoming public speaking anxiety.       ,confid soar after overcom public speak anxieti,0.0,0.06666666666666667,neutral, Confidence    
+Contentment in the midst of a family gathering filled with laughter. ,content midst famili gather fill laughter,0.0,0.0,neutral, Contentment   
+Enthusiasm for learning new skills and expanding knowledge.      ,enthusiasm learn new skill expand knowledg,0.13636363636363635,0.45454545454545453,positive, Enthusiasm    
+Surprise and delight at discovering a hidden gem in the city.    ,surpris delight discov hidden gem citi,-0.16666666666666666,0.3333333333333333,negative, Surprise      
+A sense of accomplishment after completing a challenging workout.,sens accomplish after complet challeng workout,0.0,0.0,neutral, Accomplishment 
+Wonderment at the beauty of a double rainbow after the rain.     ,wonder beauti doubl rainbow after rain,0.0,0.0,neutral, Wonderment    
+Optimism for a bright future amidst challenging times.           ,optim bright futur amidst challeng time,0.7000000000000001,0.7999999999999999,positive, Optimism      
+Pride in achieving a personal milestone in career progression.   ,pride achiev person mileston career progress,0.0,0.0,neutral, Pride         
+Happiness blooms like flowers in a garden on a sunny day.        ,happi bloom like flower garden sunni day,0.0,0.0,neutral, Happiness     
+Elation over discovering a rare book in a quaint bookstore.      ,elat discov rare book quaint bookstor,0.3,0.9,positive, Elation       
+Curiosity piqued by the mysteries of an ancient archaeological site.,curios piqu by mysteri ancient archaeolog site,0.0,0.0,neutral, Curiosity   
+Mesmerized by the cosmic dance of fireflies on a moonlit night.    ,mesmer by cosmic danc firefli moonlit night,0.0,0.0,neutral, Enchantment   
+Intrigued by the symphony of colors in an abstract art exhibition. ,intrigu by symphoni color abstract art exhibit,0.0,0.0,neutral, Intrigue      
+Giggles and joy echo in the air during a children's playdate.      ,giggl joy echo air dure children s playdat,0.8,0.2,positive, PlayfulJoy    
+Enveloped in serenity while practicing mindfulness by the lake.    ,envelop seren practic mind by lake,0.0,0.0,neutral, Mindfulness   
+Chasing dreams like a kite soaring high in the vast open sky.      ,chase dream like kite soar high vast open sky,0.05333333333333334,0.68,positive, DreamChaser   
+Spellbound by the elegance of a ballroom dance under crystal chandeliers. ,spellbound by eleg ballroom danc crystal chandeli,0.0,0.0,neutral, Elegance 
+Whimsical delight in a world of fairy tales and magical creatures.  ,whimsic delight world fairi tale magic creatur,0.5,1.0,positive, Whimsy        
+Pensive contemplation amid the ancient ruins of a forgotten civilization. ,pensiv contempl amid ancient ruin forgotten civil,0.0,0.0,neutral, Pensive 
+Embracing the thrill of speed on a rollercoaster's exhilarating twists. ,embrac thrill speed rollercoast s exhilar twist,0.0,0.0,neutral, Thrill      
+Harmony resonates as musicians play a melody of unity and togetherness. ,harmoni reson as musician play melodi uniti togeth,0.0,0.0,neutral, Harmony    
+A burst of creativity in the quiet solitude of an artist's studio.  ,burst creativ quiet solitud artist s studio,0.0,0.3333333333333333,neutral, Creativity   
+Radiant joy akin to blooming flowers on a sun-kissed spring morning. ,radiant joy akin to bloom flower sun kiss spring morn,0.8,0.2,positive, Radiance    
+A sense of wonder at the vastness of the cosmos on a stargazing night. ,sens wonder vast cosmo stargaz night,0.0,1.0,neutral, Wonder     
+Rejuvenated by the salty breeze and the sound of waves at the seaside. ,rejuven by salti breez sound wave seasid,0.4,0.4,positive, Rejuvenation 
+Whispers of inspiration from the rustling leaves in a serene forest. ,whisper inspir rustl leav seren forest,0.0,0.0,neutral, Inspiration 
+Savoring the warmth of a cup of cocoa on a chilly winter evening.   ,savor warmth cup cocoa chilli winter even,0.0,0.0,neutral, Coziness     
+Heartfelt gratitude for the laughter shared during a family reunion. ,heartfelt gratitud laughter share dure famili reunion,0.0,1.0,neutral, Gratitude  
+"Embarking on a culinary adventure, savoring exotic flavors around the world. ",embark culinari adventur savor exot flavor around world,0.0,0.0,neutral, Adventure 
+Euphoria floods in as the final puzzle piece clicks into place.       ,euphoria flood as final puzzl piec click place,0.0,1.0,neutral, Euphoria   
+Awe-inspired by the grandeur of an ancient cathedral's intricate architecture. ,awe inspir by grandeur ancient cathedr s intric architectur,0.0,0.0,neutral, Awe    
+Captivated by the ethereal beauty of a field filled with fireflies. ,captiv by ether beauti field fill firefli,0.0,0.0,neutral, Enchantment   
+Immersed in the enchanting melodies of a street musician's violin. ,immers enchant melodi street musician s violin,0.0,0.0,neutral, Melodic       
+Joyful laughter resonates through a lively summer carnival.         ,joy laughter reson through live summer carniv,0.4681818181818182,0.35,positive, FestiveJoy    
+Exploring the universe within during a mindful meditation session. ,explor univers within dure mind medit session,0.0,0.0,neutral, InnerJourney  
+Soaring like a free spirit on the winds of a coastal cliff.        ,soar like free spirit wind coastal cliff,0.4,0.8,positive, Freedom       
+Dazzled by the elegance of a masquerade ball's dazzling costumes. ,dazzl by eleg masquerad ball s dazzl costum,0.0,0.0,neutral, Dazzle        
+Whimsical delight in a world of whimsical fairy tales.             ,whimsic delight world whimsic fairi tale,0.0,0.0,neutral, Whimsy        
+Reflective contemplation amid the ruins of a forgotten era.        ,reflect contempl amid ruin forgotten era,0.0,0.0,neutral, Reflection    
+Riding the adrenaline rush on a rollercoaster's wild twists.      ,ride adrenalin rush rollercoast s wild twist,0.1,0.4,positive, Adrenaline     
+Harmony resonates as musicians play a symphony of unity.           ,harmoni reson as musician play symphoni uniti,0.0,0.0,neutral, Harmony       
+A burst of artistic creativity in the quietude of an artist's studio. ,burst artist creativ quietud artist s studio,0.0,0.0,neutral, ArtisticBurst 
+Radiant joy akin to blossoming flowers on a sunlit spring morning. ,radiant joy akin to blossom flower sunlit spring morn,0.8,0.2,positive, Radiance      
+Awe-inspired by the vastness of the cosmos on a stargazing night.   ,awe inspir by vast cosmo stargaz night,0.0,1.0,neutral, Wonder       
+Rejuvenated by the salty breeze and the sound of waves at the seaside. ,rejuven by salti breez sound wave seasid,0.4,0.4,positive, Rejuvenation 
+Whispers of inspiration from the rustling leaves in a serene forest. ,whisper inspir rustl leav seren forest,0.0,0.0,neutral, Inspiration  
+Savoring the warmth of a cup of cocoa on a chilly winter evening.   ,savor warmth cup cocoa chilli winter even,0.0,0.0,neutral, Coziness     
+Heartfelt gratitude for the laughter shared during a family reunion. ,heartfelt gratitud laughter share dure famili reunion,0.0,1.0,neutral, Gratitude  
+"Embarking on a culinary odyssey, savoring flavors around the world. ",embark culinari odyssey savor flavor around world,0.0,0.0,neutral, CulinaryOdyssey 
+Euphoria floods in as the final puzzle piece fits perfectly.       ,euphoria flood as final puzzl piec fit perfectli,0.2,0.7,positive, Euphoria     
+Awe-struck by the grandeur of an ancient cathedral's intricate architecture. ,awe struck by grandeur ancient cathedr s intric architectur,0.0,0.0,neutral, Awe    
+Curiosity awakened by the mysteries of an ancient archaeological site. ,curios awaken by mysteri ancient archaeolog site,0.0,0.0,neutral, Curiosity  
+Giddy with excitement as the first snowflakes dance from the sky. ,giddi excit as first snowflak danc sky,0.25,0.3333333333333333,positive, Excitement   
+Contentment envelops as the aroma of freshly baked bread fills the air. ,content envelop as aroma freshli bake bread fill air,0.0,0.0,neutral, Contentment 
+Inspired by the resilience of a lone tree standing tall in a storm. ,inspir by resili lone tree stand tall storm,0.0,0.0,neutral, Resilience   
+"Lost in the pages of a captivating novel, transported to another world. ",lost page captiv novel transport to anoth world,0.0,0.0,neutral, Immersion 
+Drenched in nostalgia while flipping through an old family photo album. ,drench nostalgia flip through old famili photo album,0.1,0.2,positive, Nostalgia 
+Spark of inspiration ignites like a shooting star in the night sky. ,spark inspir ignit like shoot star night sky,0.0,0.0,neutral, Spark        
+Imbued with gratitude for the simple pleasure of a warm cup of tea. ,imbu gratitud simpl pleasur warm cup tea,0.6,0.6,positive, Gratitude    
+Marveling at the kaleidoscope of colors in a vibrant street market. ,marvel kaleidoscop color vibrant street market,0.16666666666666666,0.3333333333333333,positive, Marvel       
+Awash with serenity as the sun sets over a tranquil lakeside retreat. ,awash seren as sun set tranquil lakesid retreat,0.0,0.0,neutral, Serenity   
+Drowning in sorrow as memories of lost love resurface.            ,drown sorrow as memori lost love resurfac,0.5,0.6,positive, Heartbreak    
+Numbness sets in as the weight of loneliness grows heavier.       ,numb set as weight loneli grow heavier,-0.6,1.0,negative, Loneliness    
+"Tears fall like raindrops, mourning the end of a cherished friendship. ",tear fall like raindrop mourn end cherish friendship,0.0,0.0,neutral, Grief      
+"Despair clouds the mind, feeling adrift in an endless sea of darkness. ",despair cloud mind feel adrift endless sea dark,-0.1375,0.575,negative, Despair   
+"Shattered by betrayal, trust crumbles like fragile glass.          ",shatter by betray trust crumbl like fragil glass,0.0,0.0,neutral, Betrayal      
+"Aching heart, the symphony of pain plays in the silence of solitude. ",ach heart symphoni pain play silenc solitud,0.0,0.0,neutral, Suffering 
+"Emotional storm, a whirlwind of sadness engulfs every thought.    ",emot storm whirlwind sad engulf everi thought,-0.5,1.0,negative, EmotionalStorm 
+"Haunted by regrets, the ghost of the past lingers relentlessly.   ",haunt by regret ghost past linger relentlessli,-0.25,0.25,negative, Regret        
+"Torn apart by grief, the echoes of loss reverberate through the soul. ",torn apart by grief echo loss reverber through soul,-0.8,0.2,negative, Grief      
+"Isolation deepens, an emotional winter where warmth is but a distant memory. ",isol deepen emot winter warmth is distant memori,-0.1,0.35,negative, Isolation 
+"Soul-crushing disappointment, hopes shattered like fragile glass. ",soul crush disappoint hope shatter like fragil glass,0.0,0.0,neutral, Disappointment 
+"Painful echoes of a love once cherished, now lost in the abyss of time. ",pain echo love cherish lost abyss time,0.5,0.6,positive, LostLove 
+"Heartache deepens, a solitary journey through the abyss of despair. ",heartach deepen solitari journey through abyss despair,0.0,0.0,neutral, Despair   
+"Melancholy lingers, a bittersweet serenade in the quietude of solitude. ",melancholi linger bittersweet serenad quietud solitud,0.0,0.0,neutral, Melancholy 
+"Bitterness like a poison, seeping into every crevice of the wounded heart. ",bitter like poison seep everi crevic wound heart,-0.1,0.5,negative, Bitterness 
+"Emotional exhaustion, the weight of the world crushing weary shoulders. ",emot exhaust weight world crush weari shoulder,0.0,0.0,neutral, Exhaustion 
+"Sorrowful echoes, a symphony of pain played by the strings of loss. ",sorrow echo symphoni pain play by string loss,0.0,0.0,neutral, Sorrow      
+"Darkness descends, engulfing the soul in the shadows of despair.  ",dark descend engulf soul shadow despair,-0.15,0.4,negative, Darkness     
+"Desperation whispers, the silent plea for a glimmer of hope in the abyss. ",desper whisper silent plea glimmer hope abyss,0.0,0.1,neutral, Desperation 
+"Heart in ruins, the remnants of shattered dreams scattered in the wind. ",heart ruin remnant shatter dream scatter wind,0.0,0.0,neutral, Ruins      
+"Shattered by the echoes of a shattered dream, fragments of hope scattered. ",shatter by echo shatter dream fragment hope scatter,0.0,0.0,neutral, Desolation 
+"Avoiding the thorns of regret, walking barefoot on the path of remorse. ",avoid thorn regret walk barefoot path remors,0.0,0.0,neutral, Regret 
+"In the labyrinth of grief, the walls echo with the footsteps of lost joy. ",labyrinth grief wall echo footstep lost joy,0.0,0.2,neutral, Grief 
+"A soul adrift in the sea of solitude, waves of loneliness crashing relentlessly. ",soul adrift sea solitud wave loneli crash relentlessli,0.0,0.0,neutral, Loneliness 
+"The bitterness of betrayal, a taste that lingers, staining the palate of trust. ",bitter betray tast that linger stain palat trust,-0.1,0.5,negative, Bitterness 
+"In the ruins of hope, echoes of shattered dreams whisper tales of loss. ",ruin hope echo shatter dream whisper tale loss,0.0,0.0,neutral, Desolation 
+"Sinking like a stone in the ocean of heartbreak, each ripple a sigh of despair. ",sink like stone ocean heartbreak rippl sigh despair,0.0,0.0,neutral, Heartbreak 
+"Tears, the ink staining the pages of a journal, a testament to silent grief. ",tear ink stain page journal testament to silent grief,-0.4,0.15000000000000002,negative, Grief 
+"In the wasteland of lost trust, the echoes of broken promises reverberate. ",wasteland lost trust echo broken promis reverber,-0.4,0.4,negative, Betrayal 
+"Avoiding the shards of shattered dreams, walking the tightrope of resilience. ",avoid shard shatter dream walk tightrop resili,0.0,0.0,neutral, Resilience 
+"Suffocating in the silence of solitude, where echoes of laughter once thrived. ",suffoc silenc solitud echo laughter thrive,0.0,0.0,neutral, Isolation 
+"Haunted by the specter of lost possibilities, a ghost that refuses to fade away. ",haunt by specter lost possibl ghost that refus to fade away,0.0,0.0,neutral, Regret 
+"In the labyrinth of despair, the echoes of a broken heart reverberate endlessly. ",labyrinth despair echo broken heart reverber endlessli,-0.4,0.4,negative, Despair 
+"Sinking like autumn leaves in the river of sorrow, carried away by the current. ",sink like autumn leav river sorrow carri away by current,0.0,0.4,neutral, Sorrow 
+"In the garden of broken dreams, petals fall, a silent testimony to shattered hopes. ",garden broken dream petal fall silent testimoni to shatter hope,-0.2,0.25,negative, Desolation 
+"Tears, the currency of grief, spent in the marketplace of lost love and longing. ",tear currenc grief spent marketplac lost love long,-0.1125,0.325,negative, Grief 
+"Wandering in the maze of betrayal, the walls closing in with every wrong turn. ",wander maze betray wall close everi wrong turn,-0.5,0.9,negative, Betrayal 
+"A soul weathered by the storm of heartbreak, seeking refuge in the calm after. ",soul weather by storm heartbreak seek refug calm after,0.30000000000000004,0.75,positive, Heartbreak 
+"In the tapestry of despair, threads of hope unravel, leaving a portrait of sorrow. ",tapestri despair thread hope unravel leav portrait sorrow,0.0,0.0,neutral, Despair 
+"Like a withered rose in the garden of love, petals fall, a silent surrender to time. ",like wither rose garden love petal fall silent surrend to time,0.3666666666666667,0.5499999999999999,positive, Loss 
+"In the void of heartache, echoes of a love song play, each note a pang of longing. ",void heartach echo love song play note pang long,0.225,0.5,positive, Heartache 
+"Nostalgia, a bittersweet dance in the moonlit ballroom of cherished memories. ",nostalgia bittersweet danc moonlit ballroom cherish memori,0.0,0.0,neutral, Nostalgia 
+"In the symphony of grief, each tear is a note, composing a melancholic melody. ",symphoni grief tear is note compos melanchol melodi,-0.8,0.2,negative, Grief 
+"Betrayal, a venomous serpent slithering through the garden of trust, poisoning roots. ",betray venom serpent slither through garden trust poison root,0.0,0.0,neutral, Betrayal 
+"Sinking in the quicksand of despair, the harder you fight, the deeper you descend. ",sink quicksand despair harder you fight deeper you descend,-0.1,0.0,negative, Despair 
+"Wandering through the cemetery of lost dreams, tombstones marking untold sorrows. ",wander through cemeteri lost dream tombston mark untold sorrow,0.0,0.0,neutral, Desolation 
+"Swept away by the river of regret, the currents of the past refusing to release. ",swept away by river regret current past refus to releas,-0.125,0.325,negative, Regret 
+"Whispers of lost love linger in the attic of the heart, forgotten but not erased. ",whisper lost love linger attic heart forgotten eras,0.5,0.6,positive, Loss 
+"In the gallery of broken promises, each shattered vow framed, a painful exhibition. ",galleri broken promis shatter vow frame pain exhibit,-0.4,0.4,negative, Betrayal 
+"The echoes of solitude, a silent conversation between a soul and its shadows. ",echo solitud silent convers between soul it shadow,0.0,0.1,neutral, Solitude 
+"Dancing on sunshine, each step a celebration of the joy found in simple moments. ",danc sunshin step celebr joy found simpl moment,0.8,0.2,positive, Joy 
+"Laughter echoes in the air, a chorus of happiness that lifts the spirit higher. ",laughter echo air choru happi that lift spirit higher,0.25,0.5,positive, Happiness 
+"In the garden of contentment, each bloom whispers tales of inner peace and joy. ",garden content bloom whisper tale inner peac joy,0.4,0.18333333333333335,positive, Contentment 
+"Chasing dreams under the vibrant sky, a journey fueled by hope and enthusiasm. ",chase dream vibrant sky journey fuel by hope enthusiasm,0.16666666666666666,0.3333333333333333,positive, Enthusiasm 
+"Serenading the stars with a heart full of gratitude, a melody of thankfulness. ",serenad star heart full gratitud melodi thank,0.35,0.55,positive, Gratitude 
+"Basking in the glow of accomplishment, each milestone a stepping stone to happiness. ",bask glow accomplish mileston step stone to happi,0.0,0.0,neutral, Accomplishment 
+"In the dance of positivity, every step is a rhythm, uplifting the soul in harmony. ",danc posit everi step is rhythm uplift soul harmoni,0.0,0.0,neutral, Positivity 
+"Overflowing with joy, a cup of laughter shared with friends, a moment cherished. ",overflow joy cup laughter share friend moment cherish,0.8,0.2,positive, Joy 
+"Draped in the warmth of kindness, a quilt of compassion stitched with love. ",drape warmth kind quilt compass stitch love,0.55,0.75,positive, Kindness 
+"In the garden of friendships, each bloom a testament to the beauty of camaraderie. ",garden friendship bloom testament to beauti camaraderi,0.0,0.0,neutral, Friendship 
+"In the embrace of love, each heartbeat is a melody, dancing to the rhythm of affection. ",embrac love heartbeat is melodi danc to rhythm affect,0.5,0.6,positive, Love 
+"Surrounded by the colors of joy, a canvas painted with laughter and endless smiles. ",surround by color joy canva paint laughter endless smile,0.325,0.35000000000000003,positive, Joy 
+"In the symphony of excitement, each note is a burst of energy, igniting the soul with fervor. ",symphoni excit note is burst energi ignit soul fervor,0.0,0.0,neutral, Excitement 
+"A surprise gift, wrapped in anticipation, unfolds a moment of delight and wonder. ",surpris gift wrap anticip unfold moment delight wonder,0.0,0.0,neutral, Surprise 
+"Lost in the maze of curiosity, each twist and turn unveils the treasures of discovery. ",lost maze curios twist turn unveil treasur discoveri,0.0,0.0,neutral, Curiosity 
+"Floating on clouds of gratitude, each raindrop a blessing, a shower of thankfulness. ",float cloud gratitud raindrop bless shower thank,0.0,0.0,neutral, Gratitude 
+"Like a comet of inspiration, streaking through the sky of creativity, leaving trails of brilliance. ",like comet inspir streak through sky creativ leav trail brillianc,0.0,0.0,neutral, Inspiration 
+"In the celebration of success, fireworks of accomplishment light up the night sky of triumph. ",celebr success firework accomplish light night sky triumph,0.35,0.35,positive, Success 
+"A symphony of laughter, each note a key to unlocking the door of boundless happiness. ",symphoni laughter note key to unlock door boundless happi,-0.1,0.85,negative, Happiness 
+"In the carnival of emotions, the rollercoaster of thrill sends the heart on a wild ride. ",carniv emot rollercoast thrill send heart wild ride,0.1,0.4,positive, Thrill 
+"Standing before the grandeur of the Eiffel Tower, a moment to reflect on the beauty of Parisian dreams. ",stand befor grandeur eiffel tower moment to reflect beauti parisian dream,0.0,0.0,neutral, Reflection 
+"Lost in the enchantment of Disneyland, each ride a journey into the realm of childhood fantasies. ",lost enchant disneyland ride journey realm childhood fantasi,0.0,0.0,neutral, Enchantment 
+"Exploring the wonders of Ferrari World, the roar of engines creating a symphony of speed. ",explor wonder ferrari world roar engin creat symphoni speed,0.0,0.0,neutral, Excitement 
+"Amidst the tulip fields of Keukenhof, a tapestry of colors that paints the soul with springtime joy. ",amidst tulip field keukenhof tapestri color that paint soul springtim joy,0.8,0.2,positive, Joy 
+"Wandering through the historical streets of Kyoto, each step a journey into the heart of Japan's traditions. ",wander through histor street kyoto step journey heart japan s tradit,0.0,0.0,neutral, Exploration 
+"In the embrace of the Grand Canyon, nature's masterpiece, a moment to marvel at Earth's grandeur. ",embrac grand canyon natur s masterpiec moment to marvel earth s grandeur,0.5,1.0,positive, Awe 
+"Journeying through the serenity of Santorini, where each sunset paints the sky with hues of tranquility. ",journey through seren santorini sunset paint sky hue tranquil,0.0,0.0,neutral, Serenity 
+"Amazed by the architectural marvels of Petra, each stone telling tales of an ancient civilization. ",amaz by architectur marvel petra stone tell tale ancient civil,0.0,0.0,neutral, Amazement 
+"Embarking on a gondola ride in Venice, each canal reflecting the romance of this timeless city. ",embark gondola ride venic canal reflect romanc thi timeless citi,0.0,0.0,neutral, Romance 
+"At the summit of Machu Picchu, a breathtaking panorama that whispers the secrets of ancient civilizations. ",summit machu picchu breathtak panorama that whisper secret ancient civil,-0.4,0.7,negative, Awe 
+"In the heart of New York City, Times Square dazzles with lights, a vibrant spectacle of urban energy. ",heart new york citi time squar dazzl light vibrant spectacl urban energi,0.17575757575757575,0.37196969696969695,positive, Excitement 
+"Captivated by the historical charm of the Colosseum, each stone echoing tales of gladiator valor. ",captiv by histor charm colosseum stone echo tale gladiat valor,0.0,0.0,neutral, Captivation 
+"Sailing the azure waters of the Maldives, each wave a whisper of serenity in paradise. ",sail azur water maldiv wave whisper seren paradis,0.0,0.0,neutral, Serenity 
+"In the midst of the Amazon rainforest, a symphony of wildlife creates an orchestra of nature's wonders. ",midst amazon rainforest symphoni wildlif creat orchestra natur s wonder,0.0,0.0,neutral, Wonder 
+"Walking the Great Wall of China, each step a testament to ancient engineering marvels. ",walk great wall china step testament to ancient engin marvel,0.8,0.75,positive, Awe 
+"At the summit of Mount Fuji, a breathtaking sunrise that paints the sky with hues of accomplishment. ",summit mount fuji breathtak sunris that paint sky hue accomplish,0.0,0.0,neutral, Accomplishment 
+"Exploring the ancient ruins of Angkor Wat, each stone whispering stories of Khmer civilization. ",explor ancient ruin angkor wat stone whisper stori khmer civil,0.0,0.0,neutral, Exploration 
+"Skiing down the slopes of the Swiss Alps, each turn a dance with the majesty of snow-capped peaks. ",ski slope swiss alp turn danc majesti snow cap peak,0.0,0.0,neutral, Adventure 
+"In the tranquility of Kyoto's bamboo forest, whispers of ancient Zen wisdom echo through the groves. ",tranquil kyoto s bamboo forest whisper ancient zen wisdom echo through grove,0.0,0.0,neutral, Tranquility 
+"Cruising the fjords of Norway, each icy landscape a breathtaking masterpiece of nature's grandeur. ",cruis fjord norway ici landscap breathtak masterpiec natur s grandeur,0.0,0.0,neutral, Grandeur 
+"At the front row of Adele's concert, each note of 'Someone Like You' resonates with soul-stirring emotion. ",front row adel s concert note someon like you reson soul stir emot,0.0,0.0,neutral, Emotion 
+"Dancing under the stars at Beyoncé's live show, feeling the power of 'Single Ladies' in every move. ",danc star beyonc s live show feel power singl ladi everi move,0.13636363636363635,0.5,positive, Energy 
+"In the crowd of a Taylor Swift concert, the lyrics of 'Love Story' create an enchanting fairy tale. ",crowd taylor swift concert lyric love stori creat enchant fairi tale,0.375,0.625,positive, Enchantment 
+"Rocking out to the guitar solos at a Queen tribute concert, a journey back in time with Freddie's spirit. ",rock out to guitar solo queen tribut concert journey back time freddi s spirit,0.0,0.0,neutral, Nostalgia 
+"Swaying to Ed Sheeran's acoustic melodies, a serene evening filled with 'Perfect' moments. ",sway to ed sheeran s acoust melodi seren even fill perfect moment,1.0,1.0,positive, Serenity 
+"Immersed in the pulsating beats of a Bruno Mars concert, where 'Uptown Funk' becomes a city of joy. ",immers pulsat beat bruno mar concert uptown funk becom citi joy,0.8,0.2,positive, Joy 
+"At a Michael Jackson tribute show, moonwalking through the hits, a celebration of the King of Pop. ",michael jackson tribut show moonwalk through hit celebr king pop,0.0,0.0,neutral, Celebration 
+"Swinging to the rhythms of a Frank Sinatra tribute, feeling the timeless charm of 'Fly Me to the Moon'. ",swing to rhythm frank sinatra tribut feel timeless charm fli me to moon,0.0,0.0,neutral, Charm 
+"In the mosh pit of a Metallica concert, the thunderous chords create a symphony of headbanging ecstasy. ",mosh pit metallica concert thunder chord creat symphoni headbang ecstasi,0.0,0.0,neutral, Ecstasy 
+"Experiencing the magic of a Coldplay concert, where 'Fix You' becomes a beacon of hope in the night. ",experienc magic coldplay concert fix you becom beacon hope night,0.5,1.0,positive, Hope 
+"At a Justin Bieber concert, the infectious beats of 'Baby' create a dance floor of unbridled enthusiasm. ",justin bieber concert infecti beat babi creat danc floor unbridl enthusiasm,0.0,0.0,neutral, Enthusiasm 
+"In the spotlight at a Lady Gaga show, each costume change is a metamorphosis of creativity and artistry. ",spotlight ladi gaga show costum chang is metamorphosi creativ artistri,0.0,0.0,neutral, Creativity 
+"Immersed in the soulful melodies of Adele, tears flow freely, moved by the emotion of 'Hello'. ",immers soul melodi adel tear flow freeli move by emot hello,0.0,0.0,neutral, Emotion 
+"Drenched in confetti at a Katy Perry concert, a kaleidoscope of colors igniting the night sky. ",drench confetti kati perri concert kaleidoscop color ignit night sky,0.0,0.0,neutral, Colorful 
+"In the audience of a Jay-Z performance, the lyrics of 'Empire State of Mind' become an anthem of pride. ",audienc jay z perform lyric empir state mind becom anthem pride,0.25,0.65,positive, Pride 
+"Dancing to Shakira's rhythmic beats, hips swaying to the hypnotic charm of 'Hips Don't Lie'. ",danc to shakira s rhythmic beat hip sway to hypnot charm hip t lie,0.0,0.0,neutral, Hypnotic 
+"At a U2 concert, the anthemic chords of 'With or Without You' create a timeless moment of connection. ",u concert anthem chord you creat timeless moment connect,0.0,0.0,neutral, Connection 
+"Rocking out at a Guns N' Roses show, the iconic riffs of 'Sweet Child o' Mine' echoing in the night. ",rock out gun n rose show icon riff sweet child o mine echo night,0.475,0.8,positive, Iconic 
+"In the crowd of an Ariana Grande concert, the high notes of 'Into You' create a euphoric symphony. ",crowd ariana grand concert high note you creat euphor symphoni,0.33,0.77,positive, Euphoria 
+"Swaying to the reggae vibes of Bob Marley's tribute concert, each chord a journey to Jamaica's soul. ",sway to regga vibe bob marley s tribut concert chord journey to jamaica s soul,0.0,0.0,neutral, Journey 
+"Captivated by the spellbinding plot twists, the audience applauds, experiencing a rollercoaster of emotions at the movie premiere. ",captiv by spellbind plot twist audienc applaud experienc rollercoast emot movi premier,0.0,0.0,neutral, Excitement 
+"As the credits roll, a profound sense of nostalgia washes over, reminiscent of cherished moments in classic films. ",as credit roll profound sens nostalgia wash reminisc cherish moment classic film,0.125,0.5833333333333334,positive, Nostalgia 
+"Streaming the latest web series, the viewer is engrossed in the characters' journey, feeling a sense of connection and empathy. ",stream latest web seri viewer is engross charact journey feel sens connect empathi,0.5,0.9,positive, Engagement 
+"At the film festival, the indie filmmaker's creation receives a standing ovation, evoking pride and a sense of accomplishment. ",film festiv indi filmmak s creation receiv stand ovat evok pride sens accomplish,0.0,0.0,neutral, Pride 
+"Watching a heartwarming family drama, tears flow freely as the characters overcome challenges, leaving the viewer with a warm glow. ",watch heartwarm famili drama tear flow freeli as charact overcom challeng leav viewer warm glow,0.6,0.6,positive, Touched 
+"At the Oscars, the actor graciously accepts an award, radiating joy and gratitude for the recognition of their outstanding performance. ",oscar actor gracious accept award radiat joy gratitud recognit their outstand perform,0.8,0.2,positive, Gratitude 
+"Discovering a hidden gem in the world of documentaries, the viewer is enlightened and inspired, feeling a renewed sense of curiosity. ",discov hidden gem world documentari viewer is enlighten inspir feel renew sens curios,-0.16666666666666666,0.3333333333333333,negative, Inspiration 
+"As the movie credits roll, the viewer experiences a mix of awe and contemplation, pondering the deeper meanings woven into the storyline. ",as movi credit roll viewer experi mix awe contempl ponder deeper mean woven storylin,-0.3125,0.6875,negative, Contemplation 
+"Binge-watching a thrilling crime series, the suspense keeps the viewer on the edge of their seat, creating a rush of adrenaline. ",bing watch thrill crime seri suspens keep viewer edg their seat creat rush adrenalin,0.0,0.0,neutral, Suspense 
+"As the closing scene unfolds, a sense of satisfaction washes over, completing the cinematic journey with a profound and fulfilling ending. ",as close scene unfold sens satisfact wash complet cinemat journey profound fulfil end,0.08333333333333333,1.0,positive, Satisfaction 
+"Celebrating a historic victory in the World Cup, the nation erupts in joy, united by the triumph of their football team. ",celebr histor victori world cup nation erupt joy unit by triumph their footbal team,0.8,0.2,positive, Joy 
+"At the Olympics, the athlete's perseverance shines through, earning a gold medal and inspiring a generation with their remarkable achievement. ",olymp athlet s persever shine through earn gold medal inspir gener their remark achiev,0.0,0.0,neutral, Inspiration 
+"In the cricket championship, a nail-biting finish leaves fans on the edge of their seats, experiencing a rollercoaster of emotions. ",cricket championship nail bite finish leav fan edg their seat experienc rollercoast emot,0.0,0.0,neutral, Excitement 
+"Witnessing a record-breaking marathon, spectators are filled with awe and admiration for the endurance and dedication of the runners. ",wit record break marathon spectat are fill awe admir endur dedic runner,0.0,0.0,neutral, Admiration 
+"In the tennis grand slam, a fierce rivalry unfolds, captivating fans with a display of skill and sportsmanship on the world stage. ",tenni grand slam fierc rivalri unfold captiv fan display skill sportsmanship world stage,0.5,1.0,positive, Captivation 
+"Cheering for the underdog in the basketball finals, the crowd erupts in applause as the team defies odds to claim the championship title. ",cheer underdog basketbal final crowd erupt applaus as team defi odd to claim championship titl,-0.08333333333333333,0.625,negative, Triumph 
+"At the golf tournament, the golfer's precision and focus lead to a stunning victory, leaving spectators in awe of their exceptional skill. ",golf tournament golfer s precis focu lead to stun victori leav spectat awe their except skill,0.0,0.0,neutral, Awe 
+"Experiencing the thrill of a high-speed Formula 1 race, fans are on the edge of their seats as drivers compete for the championship. ",experienc thrill high speed formula race fan are edg their seat as driver compet championship,0.16,0.5399999999999999,positive, Thrill 
+"In the cycling world championship, the climber conquers challenging terrains, symbolizing determination and achievement against all odds. ",cycl world championship climber conquer challeng terrain symbol determin achiev against odd,-0.16666666666666666,0.25,negative, Determination 
+"Witnessing a heartwarming comeback in the hockey finals, fans share tears of joy as the team secures a historic victory after adversity. ",wit heartwarm comeback hockey final fan share tear joy as team secur histor victori after advers,0.4,0.6,positive, Heartwarming 
+"After a series of defeats, the soccer team faces disappointment, struggling to find the silver lining in a challenging season. ",after seri defeat soccer team face disappoint struggl to find silver line challeng season,0.0,0.0,neutral, Disappointment 
+"In the tennis tournament, a highly anticipated player experiences a setback, leaving fans in shock and questioning the unforeseen turn of events. ",tenni tournament highli anticip player experi setback leav fan shock question unforeseen turn event,0.0,0.0,neutral, Frustration 
+"Facing a defeat in the championship, the boxer reflects on the challenges, vowing to return stronger and more determined in the next bout. ",face defeat championship boxer reflect challeng vow to return stronger determin next bout,0.0,0.0,neutral, Reflection 
+"In the midst of a cycling race, a tire blowout leads to frustration for the cyclist, who valiantly tries to overcome the unexpected obstacle. ",midst cycl race tire blowout lead to frustrat cyclist who valiantli tri to overcom unexpect obstacl,0.0,0.0,neutral, Obstacle 
+"The gymnast's unexpected fall during a routine sparks a wave of sympathy from the audience, highlighting the vulnerability of sports. ",gymnast s unexpect fall dure routin spark wave sympathi audienc highlight vulner sport,0.0,0.0,neutral, Sympathy 
+"In the golf tournament, a missed crucial putt results in defeat, causing the golfer to reflect on the pressure of high-stakes competition. ",golf tournament miss crucial putt result defeat caus golfer to reflect pressur high stake competit,0.08,0.77,positive, Pressure 
+"Experiencing a series of losses in the basketball season, the team grapples with frustration, determined to turn the tide with renewed effort. ",experienc seri loss basketbal season team grappl frustrat determin to turn tide renew effort,0.0,0.0,neutral, Renewed Effort 
+"Despite meticulous training, the swimmer faces disappointment as a split-second miscalculation costs them the lead in a crucial race. ",despit meticul train swimmer face disappoint as split second miscalcul cost them lead crucial race,0.0,0.5,neutral, Miscalculation 
+"The weightlifter's failed attempt at a personal record results in frustration, highlighting the challenging nature of pushing physical limits. ",weightlift s fail attempt person record result frustrat highlight challeng natur push physic limit,-0.5,0.29999999999999993,negative, Challenge 
+"In the midst of a soccer match, an unexpected own goal creates a moment of despair for the player, as teammates console and encourage them. ",midst soccer match unexpect goal creat moment despair player as teammat consol encourag them,0.0,0.0,neutral, Despair 
+"In the serene beauty of a sunset, nature unfolds a canvas of colors, evoking a sense of tranquility and wonder. ",seren beauti sunset natur unfold canva color evok sens tranquil wonder,0.0,0.0,neutral, Tranquility 
+"Embarking on a spontaneous road trip, the traveler discovers hidden gems, creating memories that will be cherished for a lifetime. ",embark spontan road trip travel discov hidden gem creat memori that be cherish lifetim,-0.16666666666666666,0.3333333333333333,negative, Adventure 
+"Amidst the bustling city, a quiet café becomes a sanctuary for reflection, where a cup of coffee brings solace to the wandering mind. ",amidst bustl citi quiet caf becom sanctuari reflect cup coffe bring solac to wander mind,0.0,0.3333333333333333,neutral, Solace 
+"Exploring the vibrant street art of a cultural neighborhood, each mural tells a story, infusing the city with creativity and expression. ",explor vibrant street art cultur neighborhood mural tell stori infus citi creativ express,0.16666666666666666,0.3333333333333333,positive, Creativity 
+"In the world of science, a breakthrough discovery unfolds, pushing the boundaries of knowledge and opening new frontiers of exploration. ",world scienc breakthrough discoveri unfold push boundari knowledg open new frontier explor,0.06818181818181818,0.4772727272727273,positive, Breakthrough 
+"Connecting with the melody of a live orchestra, the music enthusiast experiences a symphony that resonates deep within the soul. ",connect melodi live orchestra music enthusiast experi symphoni that reson deep within soul,0.06818181818181818,0.45,positive, Harmony 
+"Embracing the aroma of freshly baked bread, the home chef finds joy in the art of baking, creating delicious memories for loved ones. ",embrac aroma freshli bake bread home chef find joy art bake creat delici memori love one,0.65,0.4,positive, Joy in Baking 
+"Wandering through a historical museum, the history enthusiast becomes immersed in the tales of the past, envisioning bygone eras. ",wander through histor museum histori enthusiast becom immers tale past envis bygon era,-0.25,0.25,negative, Envisioning History 
+"In the realm of literature, a captivating novel transports the reader to distant lands, weaving a tapestry of imagination and escape. ",realm literatur captiv novel transport reader to distant land weav tapestri imagin escap,-0.1,0.35,negative, Imagination 
+"Capturing the essence of a bustling market, the photographer freezes moments in time, each frame telling a unique and vibrant story. ",captur essenc bustl market photograph freez moment time frame tell uniqu vibrant stori,0.16666666666666666,0.3333333333333333,positive, Vibrancy 
+"Underneath the city lights, the dancer expresses emotions through graceful movements, creating a mesmerizing performance under the night sky. ",underneath citi light dancer express emot through grace movement creat mesmer perform night sky,0.4,0.7,positive, Mesmerizing 
+"In the heart of a bustling market, the street food connoisseur indulges in a culinary adventure, savoring diverse flavors and aromas. ",heart bustl market street food connoisseur indulg culinari adventur savor divers flavor aroma,0.0,0.0,neutral, Culinary Adventure 
+"As the first snowflake descends, the winter enthusiast eagerly prepares for a season of frosty delights, anticipating the magic of snow-covered landscapes. ",as first snowflak descend winter enthusiast eagerli prepar season frosti delight anticip magic snow cover landscap,0.375,0.6666666666666666,positive, Winter Magic 
+"Amidst the pages of a captivating mystery novel, the reader unravels clues and secrets, experiencing a thrilling journey of suspense and revelation. ",amidst page captiv mysteri novel reader unravel clue secret experienc thrill journey suspens revel,-0.4,0.7,negative, Thrilling Journey 
+"Surrounded by the vibrant colors of a flower garden, the gardener nurtures blossoms, finding joy in the beauty of nature's ever-changing canvas. ",surround by vibrant color flower garden garden nurtur blossom find joy beauti natur s ever chang canva,0.48333333333333334,0.26666666666666666,positive, Nature's Beauty 
+"At the astronomy observatory, the stargazer marvels at the vastness of the cosmos, contemplating the mysteries hidden within the celestial expanse. ",astronomi observatori stargaz marvel vast cosmo contempl mysteri hidden within celesti expans,-0.08333333333333333,0.6666666666666666,negative, Celestial Wonder 
+"Engulfed in the aroma of freshly brewed coffee, the writer finds inspiration in every sip, embarking on a journey of creativity and prose. ",engulf aroma freshli brew coffe writer find inspir everi sip embark journey creativ prose,0.0,0.0,neutral, Creative Inspiration 
+"In the realm of fashion, the designer unveils a collection that tells a story, blending innovation and tradition on the runway of creativity. ",realm fashion design unveil collect that tell stori blend innov tradit runway creativ,0.0,0.0,neutral, Runway Creativity 
+"As the waves crash against the shore, the surfer embraces the thrill of riding the ocean's energy, capturing the essence of freedom in each wave. ",as wave crash against shore surfer embrac thrill ride ocean s energi captur essenc freedom wave,0.0,0.0,neutral, Ocean's Freedom 
+"Exploring the historical architecture of an ancient city, the traveler is transported to a bygone era, where each monument whispers tales of the past. ",explor histor architectur ancient citi travel is transport to bygon era monument whisper tale past,-0.25,0.25,negative, Whispers of the Past 
+Successfully avoided eye contact with my crush in the hallway. Mission accomplished. #TeenCrush #StealthMode ,success avoid eye contact my crush hallway mission accomplish,0.3,0.0,positive, Excitement 
+Ran out of snacks during a movie marathon. Crisis level: Emergency! #MovieNightStruggles #TeenProblems ,ran out snack dure movi marathon crisi level emerg,0.0,0.0,neutral, Boredom 
+Spent an hour choosing the perfect filter for a selfie. The struggle for that Instagram aesthetic is real. #SelfieQueen #TeenVibes ,spent hour choos perfect filter selfi struggl that instagram aesthet is real,0.3666666666666667,0.46666666666666673,positive, Joy 
+Lost my headphones again. How do they vanish into thin air? #HeadphoneMystery #TeenLife ,lost my headphon do they vanish thin air,-0.4,0.8500000000000001,negative, Frustration 
+Decided to study for exams but ended up making memes about studying instead. Procrastination level: Expert. #ProcrastinationNation #TeenConfessions ,decid to studi exam end make meme about studi instead procrastin level expert,0.0,0.0,neutral, Surprise 
+"Got dressed for the day, then remembered it's Saturday. Oops. #WeekendVibes #TeenStruggles ",got dress day rememb it s saturday oop,0.0,0.0,neutral, Indifference 
+Survived a group project without any drama. Miracles do happen. #GroupProjectSuccess #TeenAchievements ,surviv group project drama miracl do happen,0.0,0.0,neutral, Satisfaction 
+"Entered the kitchen with the intention to cook. Left with a bag of chips. Cooking is overrated, anyway. #MasterChefInTraining #TeenHumor ",enter kitchen intent to cook left bag chip cook is overr anyway,0.0,0.0,neutral, Disgust 
+"Staring at the clock in class, waiting for the bell to ring like it's the most exciting event of the day. #ClassCountdown #TeenLife ",stare clock class wait bell to ring like it s excit event day,0.0,0.0,neutral, Surprise 
+"Discovered a new book series and spent the whole night reading. Who needs sleep, anyway? #BookwormLife #LateNightReading ",discov new book seri spent whole night read who need sleep anyway,0.07878787878787878,0.3181818181818182,positive, Joy 
+"Bought a new video game, played for hours, forgot to eat. The ultimate gaming session. #GamerLife #NoFoodGaming ",bought new video game play hour forgot to eat ultim game session,-0.22121212121212122,0.41818181818181815,negative, Excitement 
+Spent the day binge-watching a new series. Productivity level: Zero. #LazyDay #TVSeriesMarathon ,spent day bing watch new seri product level zero,0.018181818181818174,0.2772727272727273,neutral, Joy 
+Caught up on the latest fashion trends and now planning a shopping spree. #Fashionista #TrendyTeen ,caught latest fashion trend plan shop spree,0.5,0.9,positive, Excitement 
+Decided to learn a new instrument. Day one: Still trying to figure out how to hold it. #MusicNovice #LearningJourney ,decid to learn new instrument day one still tri to figur out to hold it,0.13636363636363635,0.45454545454545453,positive, Frustration 
+Spent hours creating the perfect playlist for every mood. Music is my therapy. #PlaylistMaker #TeenMusicLover ,spent hour creat perfect playlist everi mood music is my therapi,0.45,0.55,positive, Joy 
+Successfully cooked a gourmet meal for the family. Chef skills unlocked! #ChefMode #TeenChef ,success cook gourmet meal famili chef skill unlock,0.3,0.0,positive, Pride 
+Spontaneously booked a weekend getaway. Adventure awaits! #TravelBug #WeekendEscape ,spontan book weekend getaway adventur await,0.0,0.0,neutral, Excitement 
+Attended a concert and danced the night away. Music is the heartbeat of life. #ConcertVibes #DanceAllNight ,attend concert danc night away music is heartbeat life,0.0,0.0,neutral, Joy 
+Rediscovered childhood cartoons and had a nostalgia-filled marathon. #CartoonNostalgia #TeenMemories ,rediscov childhood cartoon had nostalgia fill marathon,0.0,0.0,neutral, Joy 
+Embarked on a DIY home decor project. Let's hope it turns out better than last time. #DIYAdventure #TeenHomeDecor ,embark diy home decor project let s hope it turn out better last time,0.25,0.2833333333333333,positive, Excitement 
+"Spent the afternoon at a museum, pretending to be cultured. Art enthusiast in the making. #MuseumDay #TeenArtLover ",spent afternoon museum pretend to be cultur art enthusiast make,-0.1,0.1,negative, Curiosity 
+Started a blog about random thoughts and musings. Blogging is the new diary. #BloggerLife #TeenBlogger ,start blog about random thought muse blog is new diari,-0.18181818181818182,0.4772727272727273,negative, Curiosity 
+Relishing a peaceful afternoon with a classic novel. Quiet moments are the best moments. #BookLover #PeacefulAfternoon ,relish peac afternoon classic novel quiet moment are best moment,0.3888888888888889,0.26666666666666666,positive, Contentment 
+"Reflecting on a lifetime of memories, each wrinkle tells a story. Embracing the beauty of aging. #LifeReflections #BeautyInAging ",reflect lifetim memori wrinkl tell stori embrac beauti age,0.0,0.0,neutral, Gratitude 
+Exploring the world of digital art. It's never too late to discover new passions. #DigitalArtistry #LateBloomer ,explor world digit art it s never late to discov new passion,0.1431818181818182,0.5272727272727272,positive, Curiosity 
+Savoring the flavors of a home-cooked meal. Simple joys are the heart of happiness. #HomeCooking #SimpleJoys ,savor flavor home cook meal simpl joy are heart happi,0.8,0.2,positive, Contentment 
+Embarking on a journey of learning a new language. The mind stays young with every new word. #LanguageLearning #NeverTooLate ,embark journey learn new languag mind stay young everi new word,0.12424242424242422,0.43636363636363634,positive, Curiosity 
+"Attended a classical music concert, feeling the timeless melodies resonate. Music transcends generations. #ClassicalMusic #TimelessMelodies ",attend classic music concert feel timeless melodi reson music transcend gener,0.16666666666666666,0.16666666666666666,positive, Joy 
+Capturing the beauty of nature through photography. Every snapshot is a treasure. #NaturePhotography #SeniorPhotographer ,captur beauti natur through photographi everi snapshot is treasur,0.0,0.0,neutral, Joy 
+"Reconnecting with old friends over a cup of tea. Friendship, the true essence of companionship. #OldFriends #Companionship ",reconnect old friend cup tea friendship true essenc companionship,0.22499999999999998,0.42500000000000004,positive, Contentment 
+"Embarked on a road trip to revisit cherished places from the past. Nostalgia, the ultimate travel companion. #RoadTrip #NostalgiaTour ",embark road trip to revisit cherish place past nostalgia ultim travel companion,-0.25,0.25,negative, Joy 
+"Joined a community choir, harmonizing with fellow voices. Music creates bonds that withstand time. #CommunityChoir #HarmonyInAging ",join commun choir harmon fellow voic music creat bond that withstand time,0.0,0.0,neutral, Joy 
+"Exploring the art of meditation, finding tranquility in the stillness of the mind. #MeditationJourney #TranquilMind ",explor art medit find tranquil still mind,0.0,0.0,neutral, Contentment 
+"Taking a stroll in the garden, appreciating the beauty of blooming flowers. Nature's wonders never cease. #GardenWalk #FloralBeauty ",take stroll garden appreci beauti bloom flower natur s wonder never ceas,0.0,0.0,neutral, Contentment 
+"Sipping on a favorite vintage wine, each sip telling a story of the years gone by. Cheers to a life well-lived. #WineLover #VintageCheers ",sip favorit vintag wine sip tell stori year gone by cheer to life well live,0.13636363636363635,0.5,positive, Contentment 
+"Participated in a community art class, unleashing creativity in the golden years. Art has no age limit. #ArtClass #SeniorArtistry ",particip commun art class unleash creativ golden year art ha age limit,0.3,0.5,positive, Joy 
+"Embarking on a journey of writing a memoir, documenting a lifetime of experiences. Every story matters. #MemoirWriting #SeniorStories ",embark journey write memoir document lifetim experi everi stori matter,0.0,0.0,neutral, Gratitude 
+"Attended a lecture on history, always fascinated by the lessons from the past. Learning is a lifelong adventure. #HistoryLecture #SeniorLearning ",attend lectur histori alway fascin by lesson past learn is lifelong adventur,-0.175,0.425,negative, Curiosity 
+"Rediscovered the joy of cooking traditional family recipes. The kitchen, a place of cherished memories. #FamilyRecipes #SeniorCooking ",rediscov joy cook tradit famili recip kitchen place cherish memori,0.8,0.2,positive, Contentment 
+"Joined a nature photography club, capturing the beauty of the great outdoors. Every click is a connection to nature. #NaturePhotography #SeniorPhotographer ",join natur photographi club captur beauti great outdoor everi click is connect to natur,0.8,0.75,positive, Joy 
+"Attended a jazz concert and swayed to the rhythm of timeless tunes. Music, a constant companion in the golden years. #JazzConcert #SeniorMusic ",attend jazz concert sway to rhythm timeless tune music constant companion golden year,0.15,0.41666666666666663,positive, Joy 
+"Joined a writing group, penning down thoughts and reflections. Writing, a journey into the depths of the soul. #WritingGroup #SeniorWriter ",join write group pen thought reflect write journey depth soul,0.0,0.0,neutral, Gratitude 
+"Embarked on a solo travel adventure, discovering the beauty of new places at my own pace. #SoloTravel #SeniorExplorer ",embark solo travel adventur discov beauti new place my pace,0.13636363636363635,0.45454545454545453,positive, Excitement 
+"Attended a vintage car show, reminiscing about the classics that once ruled the roads. Nostalgia in every rev. #VintageCars #ClassicRides ",attend vintag car show reminisc about classic that rule road nostalgia everi rev,0.16666666666666666,0.16666666666666666,positive, Joy 
+"Started a community garden, growing not just plants but friendships too. Green thumbs unite! #CommunityGarden #SeniorGardener ",start commun garden grow plant friendship green thumb unit,-0.2,0.3,negative, Joy 
+"Hosted a family dinner, where laughter echoed louder than the clinking of utensils. Family, the heart of happiness. #FamilyDinner #SeniorHost ",host famili dinner laughter echo louder clink utensil famili heart happi,0.0,0.0,neutral, Contentment 
+"Enrolled in a dance class for seniors, moving to the rhythm of life. Age is just a number on the dance floor. #DanceClass #SeniorDancer ",enrol danc class senior move to rhythm life age is number danc floor,0.0,0.0,neutral, Joy 
+"Visited an art gallery, appreciating the brushstrokes that tell tales of creativity. Art, an eternal companion. #ArtGallery #SeniorArtLover ",visit art galleri appreci brushstrok that tell tale creativ art etern companion,0.0,0.0,neutral, Joy 
+"Started a book club for seniors, where discussions are as lively as the characters in the novels. #BookClub #SeniorReaders ",start book club senior discuss are as live as charact novel,0.13636363636363635,0.5,positive, Joy 
+"Hosted a picnic in the park, basking in the warmth of friendship and sunshine. Simple joys, timeless memories. #ParkPicnic #SeniorJoy ",host picnic park bask warmth friendship sunshin simpl joy timeless memori,0.8,0.2,positive, Contentment 
+"Participated in a local theater production, proving that the stage belongs to every age. #TheaterProduction #SeniorActor ",particip local theater product prove that stage belong to everi age,0.0,0.0,neutral, Joy 
+"Embarked on a hiking adventure, conquering trails and relishing the beauty of nature. Age is just a number on the mountaintop. #HikingAdventure #SeniorHiker ",embark hike adventur conquer trail relish beauti natur age is number mountaintop,0.0,0.0,neutral, Excitement 
+Hosted a photography exhibition featuring snapshots of a life well-lived. Every photo has a story to tell. #PhotographyExhibition #SeniorPhotographer ,host photographi exhibit featur snapshot life well live everi photo ha stori to tell,0.13636363636363635,0.5,positive, Gratitude 
+"Joined a seniors' cycling club, feeling the wind in my hair and the freedom of the open road. #CyclingClub #SeniorCyclist ",join senior cycl club feel wind my hair freedom open road,0.0,0.5,neutral, Excitement 
+"Attended a wine tasting event, savoring the richness of flavors that age like fine wine. Cheers to the golden years! #WineTasting #SeniorWineLover ",attend wine tast event savor rich flavor that age like fine wine cheer to golden year,0.36388888888888893,0.5833333333333334,positive, Joy 
+"Started learning ballroom dancing, gliding gracefully across the dance floor. Ageless elegance in every step. #BallroomDancing #SeniorDancer ",start learn ballroom danc glide grace across danc floor ageless eleg everi step,0.0,0.0,neutral, Joy 
+"Organized a community painting event, turning blank canvases into a masterpiece of shared creativity. #PaintingEvent #SeniorArtist ",organ commun paint event turn blank canvas masterpiec share creativ,0.0,0.0,neutral, Joy 
+"Hosted a 'memory lane' evening with old friends, reminiscing about the adventures that shaped our lives. #MemoryLane #SeniorReminiscing ",host memori lane even old friend reminisc about adventur that shape our live,0.11818181818181818,0.35,positive, Gratitude 
+"Joined a seniors' astronomy club, stargazing and finding wonder in the vastness of the cosmos. #AstronomyClub #SeniorStargazer ",join senior astronomi club stargaz find wonder vast cosmo,0.0,1.0,neutral, Curiosity 
+"Attended a local jazz festival, tapping toes to the tunes that have stood the test of time. Music, a lifelong love affair. #JazzFestival #SeniorMusicLover ",attend local jazz festiv tap toe to tune that have stood test time music lifelong love affair,0.13333333333333333,0.39999999999999997,positive, Joy 
+"Started a blog sharing the wisdom gained through the years, proving that every day is a chance to learn and grow. #SeniorWisdom #Blog ",start blog share wisdom gain through year prove that everi day is chanc to learn grow,0.0,0.0,neutral, Gratitude 
+"Participated in a charity run, proving that age is no barrier to supporting meaningful causes. #CharityRun #SeniorRunner ",particip chariti run prove that age is barrier to support meaning caus,0.0,0.0,neutral, Excitement 
+"Survived a challenging physics exam. Equations, you won't defeat me! ",surviv challeng physic exam equat you won t defeat me,0.0,0.0,neutral, Relief 
+Exploring the world of coding. Debugging is an adventure on its own! #CodingJourney #HighSchoolCoder ,explor world code debug is adventur it,0.0,0.0,neutral, Excitement 
+"Joined the school debate team. Words are my weapons, and I'm ready for battle! ",join school debat team word are my weapon i m readi battl,0.0,0.0,neutral, Excitement 
+"Started a photography club at school. Capturing moments, one snapshot at a time! ",start photographi club school captur moment one snapshot time,0.0,0.0,neutral, Joy 
+"Daydreaming about the upcoming prom. The dress, the dance – it's a fairytale in the making! ",daydream about upcom prom dress danc it s fairytal make,0.0,0.0,neutral, Excitement 
+Convinced the teacher to have class outdoors. Learning equations with a side of fresh air! ,convinc teacher to have class outdoor learn equat side fresh air,0.3,0.5,positive, Positive 
+"Accidentally spilled paint in art class. Abstract art, right? #ArtClassAdventures #HighSchoolArtist ",accident spill paint art class abstract art right,0.2857142857142857,0.5357142857142857,positive, Embarrassed 
+Trying to master the perfect kickflip on my skateboard. Skating into the weekend like a pro! ,tri to master perfect kickflip my skateboard skate weekend like pro,1.0,1.0,positive, Excitement 
+Bonding with friends over the latest K-pop sensation. Fangirling at its finest! ,bond friend latest k pop sensat fangirl it finest,0.5,0.9,positive, Joy 
+Spent hours perfecting a chemistry experiment. Mixing potions like a wizard! ,spent hour perfect chemistri experi mix potion like wizard,0.45,0.55,positive, Joy 
+Successfully organized a surprise birthday party for a friend. Party planning expert mode: Achieved! ,success organ surpris birthday parti friend parti plan expert mode achiev,0.3,0.0,positive, Joy 
+"Joined the drama club to unleash my inner actor. Lights, camera, action! ",join drama club to unleash my inner actor light camera action,0.16666666666666666,0.3222222222222222,positive, Excitement 
+Got my hands on the latest fantasy novel. Diving into realms of magic and adventure! ,got my hand latest fantasi novel dive realm magic adventur,0.5,0.95,positive, Excitement 
+Mastering the art of the perfect doodle during boring classes. Doodles: A+! ,master art perfect doodl dure bore class doodl,1.0,1.0,positive, Joy 
+Attempting to break the school record for the longest handstand. Wish me luck! ,attempt to break school record longest handstand wish me luck,0.0,0.0,neutral, Excitement 
+Sneaking snacks into class like a pro. The art of snack-smuggling is a sacred skill! ,sneak snack class like pro art snack smuggl is sacr skill,0.0,0.0,neutral, Mischievous 
+Hosting a sleepover with friends this weekend. Preparing for a night of laughter and memories! ,host sleepov friend thi weekend prepar night laughter memori,0.0,0.0,neutral, Excitement 
+"Spent hours on a TikTok dance, only to realize I have two left feet. Dance fail: Unleashed! ",spent hour tiktok danc to realiz i have two left feet danc fail unleash,-0.19999999999999998,0.1333333333333333,negative, Embarrassed 
+Accidentally liked my crush's old photo while stalking their profile. Awkward level: Maximum! ,accident like my crush s old photo stalk their profil awkward level maximum,-0.25,0.6,negative, Embarrassed 
+Tried to impress my crush with a smooth conversation. Ended up spilling my drink. Smooth level: Nonexistent! ,tri to impress my crush smooth convers end spill my drink smooth level nonexist,0.4,0.5,positive, Embarrassed 
+Mastered the art of creating paper airplanes during lecture. Paper planes: Soaring to new heights! ,master art creat paper airplan dure lectur paper plane soar to new height,0.13636363636363635,0.45454545454545453,positive, Joy 
+Trying to set a new trend by juggling textbooks between classes. Academic juggling: A unique skill! ,tri to set new trend by juggl textbook between class academ juggl uniqu skill,0.13636363636363635,0.45454545454545453,positive, Excitement 
+Hiding a snack stash in my backpack for emergency cravings. Snack ninja mode: Activated! ,hide snack stash my backpack emerg crave snack ninja mode activ,0.0,0.0,neutral, Mischievous 
+Planning a surprise scavenger hunt for friends. Anticipating the thrill and excitement! ,plan surpris scaveng hunt friend anticip thrill excit,0.0,0.0,neutral, Excitement 
+Danced in the rain to celebrate the end of exams. Rain dance: Unexpectedly refreshing! ,danc rain to celebr end exam rain danc unexpectedli refresh,0.0,0.0,neutral, Joy 
+Accidentally sent a text meant for a friend to the class group chat. Texting fail: Oops moment! ,accident sent text meant friend to class group chat text fail oop moment,-0.5,0.29999999999999993,negative, Embarrassed 
+Tried a magic trick to impress classmates. Magic fail: Where did that rabbit go? ,tri magic trick to impress classmat magic fail did that rabbit go,0.16666666666666666,0.7666666666666666,positive, Embarrassed 
+Perfecting the art of creating origami during a dull lecture. Origami mastery: A+! ,perfect art creat origami dure dull lectur origami masteri,0.35416666666666663,0.75,positive, Joy 
+Attempting to set a new record for the most consecutive hacky sack kicks. Hacky sack skills: Unleashed! ,attempt to set new record consecut hacki sack kick hacki sack skill unleash,0.13636363636363635,0.45454545454545453,positive, Excitement 
+Creating a secret handshake with friends. Friendship level: Expert! ,creat secret handshak friend friendship level expert,-0.4,0.7,negative, Joy 
+Embarking on a mission to find the best burger joint in town. Burger connoisseur: Reporting for duty! ,embark mission to find best burger joint town burger connoisseur report duti,1.0,0.3,positive, Excitement 
+Practicing a stand-up comedy routine for the upcoming talent show. Comedy gig: In the making! ,practic stand comedi routin upcom talent show comedi gig make,0.0,0.0,neutral, Joy 
+Accidentally sent a love letter to the wrong person. Love note fail: Maximum embarrassment! ,accident sent love letter to wrong person love note fail maximum embarrass,0.0,0.6,neutral, Embarrassed 
+Attempting to impress the teacher with an elaborate science experiment. Science geek mode: Activated! ,attempt to impress teacher elabor scienc experi scienc geek mode activ,0.0,0.0,neutral, Excitement 
+Crafting intricate friendship bracelets for the whole squad. Friendship level: Expert weaver! ,craft intric friendship bracelet whole squad friendship level expert weaver,0.2,0.4,positive, Joy 
+Attempting to beat the record for the most consecutive cartwheels. Cartwheel challenge: Underway! ,attempt to beat record consecut cartwheel cartwheel challeng underway,0.0,0.0,neutral, Excitement 
+Organizing a movie marathon with friends. Popcorn and cinematic adventures await! ,organ movi marathon friend popcorn cinemat adventur await,0.0,0.0,neutral, Joy 
+Experimenting with a new hair color. A bold change for a bold semester! ,experi new hair color bold chang bold semest,0.2676767676767677,0.5959595959595959,positive, Excitement 
+Building a time capsule to capture memories for the future. Time-traveling emotions! ,build time capsul to captur memori futur time travel emot,0.0,0.0,neutral, Joy 
+Accidentally walked into the wrong classroom on the first day. Classroom mix-up: Awkward start! ,accident walk wrong classroom first day classroom mix awkward start,-0.2833333333333333,0.7444444444444445,negative, Embarrassed 
+Trying out a new smoothie recipe for a healthy start to the week. Smoothie enthusiast: Level up! ,tri out new smoothi recip healthi start to week smoothi enthusiast level,0.13636363636363635,0.45454545454545453,positive, Excitement 
+Reflecting on the challenges of the school year. Feeling a bit overwhelmed with assignments. ,reflect challeng school year feel bit overwhelm assign,0.0,0.0,neutral, Sad 
+Encountered some mean-spirited comments online. Dealing with online hate is never easy. ,encount mean spirit comment onlin deal onlin hate is never easi,-0.55625,0.79375,negative, Hate 
+Had a bad day at school. Everything seems to be going wrong. ,had bad day school everyth seem to be go wrong,-0.5999999999999999,0.7833333333333333,negative, Bad 
+Feeling down after not making the sports team. Disappointment lingers. ,feel after make sport team disappoint linger,0.0,0.0,neutral, Sad 
+Witnessed a heated argument in the cafeteria. Unpleasant atmosphere at lunch. ,wit heat argument cafeteria unpleas atmospher lunch,0.0,0.0,neutral, Hate 
+Received a not-so-great grade on a major project. Academic frustration setting in. ,receiv great grade major project academ frustrat set,0.43125,0.625,positive, Bad 
+Dealing with a personal setback. Sometimes life throws unexpected challenges. ,deal person setback sometim life throw unexpect challeng,0.0,0.0,neutral, Sad 
+Feeling lonely on a Saturday night. Sometimes solitude hits harder than expected. ,feel lone saturday night sometim solitud hit harder expect,-0.1,0.0,negative, Sad 
+Experiencing cyberbullying. Hateful messages online are disheartening. ,experienc cyberbulli hate messag onlin are dishearten,-0.8,0.9,negative, Hate 
+Caught in a torrential rainstorm without an umbrella. Today's weather is just bad luck. ,caught torrenti rainstorm umbrella today s weather is bad luck,-0.6999999999999998,0.6666666666666666,negative, Bad 
+Missing an important event due to unforeseen circumstances. A day filled with sadness. ,miss import event due to unforeseen circumst day fill sad,-0.3125,0.6875,negative, Sad 
+Dealing with unfounded rumors circulating about personal life. Rumors can be hurtful. ,deal unfound rumor circul about person life rumor be hurt,0.0,0.0,neutral, Hate 
+Got a flat tire on the way to an important meeting. Talk about a series of bad events! ,got flat tire way to import meet talk about seri bad event,-0.36249999999999993,0.3958333333333333,negative, Bad 
+Feeling a sense of emptiness after a close friend moves away. Farewells are always sad. ,feel sens empti after close friend move away farewel are alway sad,-0.5,1.0,negative, Sad 
+Facing rejection from a dream college. Disheartened but determined to explore other paths. ,face reject dream colleg dishearten determin to explor path,0.0,0.0,neutral, Sad 
+Encountering online toxicity during a gaming session. Hateful comments can ruin the fun. ,encount onlin toxic dure game session hate comment ruin fun,-0.30000000000000004,0.5,negative, Hate 
+Having a bad hair day and feeling self-conscious. Bad hair days can affect confidence. ,have bad hair day feel self consciou bad hair day affect confid,-0.6999999999999998,0.6666666666666666,negative, Bad 
+Feeling a sense of despair after a major project failure. Hard work didn't pay off this time. ,feel sens despair after major project failur hard work didn t pay off thi time,-0.11458333333333334,0.5208333333333333,negative, Sad 
+Experiencing hate comments for expressing personal opinions. Online negativity prevails. ,experienc hate comment express person opinion onlin neg prevail,-0.8,0.9,negative, Hate 
+Having a string of bad luck with constant technology malfunctions. Tech troubles galore! ,have string bad luck constant technolog malfunct tech troubl galor,-0.3499999999999999,0.5,negative, Bad 
+Missing out on a long-anticipated event due to unexpected circumstances. A day filled with sadness. ,miss out long anticip event due to unexpect circumst day fill sad,-0.225,0.5916666666666667,negative, Sad 
+Trying out a new study technique for upcoming exams. Exploring different learning strategies. ,tri out new studi techniqu upcom exam explor differ learn strategi,0.13636363636363635,0.45454545454545453,positive, Neutral 
+Organizing a community cleanup event for a cleaner neighborhood. Promoting environmental awareness. ,organ commun cleanup event cleaner neighborhood promot environment awar,0.0,0.0,neutral, Neutral 
+Sharing favorite book recommendations with classmates. Building a mini book club. ,share favorit book recommend classmat build mini book club,0.0,0.0,neutral, Neutral 
+Experimenting with a new recipe for a school bake sale. Baking adventures in the kitchen. ,experi new recip school bake sale bake adventur kitchen,0.13636363636363635,0.45454545454545453,positive, Neutral 
+Collaborating on a school project with peers. Teamwork makes the dream work. ,collabor school project peer teamwork make dream work,0.0,0.0,neutral, Neutral 
+Attending a school club meeting to explore new interests. Dabbling in extracurricular activities. ,attend school club meet to explor new interest dabbl extracurricular activ,0.13636363636363635,0.45454545454545453,positive, Neutral 
+Exploring a new part-time job opportunity for gaining work experience. Career development in progress. ,explor new part time job opportun gain work experi career develop progress,0.13636363636363635,0.45454545454545453,positive, Neutral 
+Attending a school assembly to stay informed about upcoming events and announcements. Staying connected with school activities. ,attend school assembl to stay inform about upcom event announc stay connect school activ,0.0,0.0,neutral, Neutral 
+Exploring a new hobby of photography during free time. Capturing moments through a lens. ,explor new hobbi photographi dure free time captur moment through len,0.2681818181818182,0.6272727272727273,positive, Neutral 
+Participating in a science fair to showcase a unique experiment. Sharing knowledge with peers. ,particip scienc fair to showcas uniqu experi share knowledg peer,0.7,0.9,positive, Neutral 
+Attending a workshop on time management to enhance organizational skills. Striving for efficiency. ,attend workshop time manag to enhanc organiz skill strive effici,0.0,0.0,neutral, Neutral 
+Volunteering at a local charity event to give back to the community. Contributing to social causes. ,volunt local chariti event to give back to commun contribut to social caus,0.011111111111111112,0.022222222222222223,neutral, Neutral 
+Collaborating on a group project to promote teamwork and shared responsibilities. Group effort in action. ,collabor group project to promot teamwork share respons group effort action,0.1,0.1,positive, Neutral 
+Participating in a debate club to enhance critical thinking and communication skills. Intellectual engagement in progress. ,particip debat club to enhanc critic think commun skill intellectu engag progress,0.0,0.0,neutral, Neutral 
+Celebrating a friend's birthday with a surprise party. Joyful moments and laughter all around! ,celebr friend s birthday surpris parti joy moment laughter around,0.8,0.2,positive, Happy 
+Successfully completing a challenging coding project. Excitement for overcoming coding hurdles! ,success complet challeng code project excit overcom code hurdl,0.3,0.0,positive, Happy 
+Attending a school talent show to support classmates. Applauding the diverse talents on display! ,attend school talent show to support classmat applaud divers talent display,0.0,0.0,neutral, Happy 
+"Exploring a new hiking trail with friends over the weekend. Nature, laughter, and good vibes! ",explor new hike trail friend weekend natur laughter good vibe,0.41818181818181815,0.5272727272727273,positive, Happy 
+Winning a friendly sports competition against rival schools. Victory celebrations in full swing! ,win friendli sport competit against rival school victori celebr full swing,0.575,0.47500000000000003,positive, Happy 
+Receiving a heartfelt letter from a pen pal in another country. Connecting across the globe! ,receiv heartfelt letter pen pal anoth countri connect across globe,0.0,1.0,neutral, Happy 
+Creating a beautiful mural with fellow art enthusiasts. The power of collaboration and creativity! ,creat beauti mural fellow art enthusiast power collabor creativ,0.0,0.0,neutral, Happy 
+Participating in a school-wide art exhibition. Witnessing creativity and spreading positive vibes! ,particip school wide art exhibit wit creativ spread posit vibe,-0.1,0.4,negative, Happy 
+Achieving a personal best in a track and field competition. The thrill of victory and self-improvement! ,achiev person best track field competit thrill victori self improv,1.0,0.3,positive, Happy 
+Collaborating on a science project that received recognition at a regional fair. Science triumphs and smiles! ,collabor scienc project that receiv recognit region fair scienc triumph smile,0.5,0.5,positive, Happy 
+"Attending a surprise birthday party organized by friends. Surrounded by love, laughter, and good company! ",attend surpris birthday parti organ by friend surround by love laughter good compani,0.6,0.6000000000000001,positive, Happy 
+Successfully fundraising for a school charity initiative. The joy of giving back to the community! ,success fundrais school chariti initi joy give back to commun,0.3666666666666667,0.06666666666666667,positive, Happy 
+"Participating in a multicultural festival, celebrating diversity with music, dance, and delicious food! ",particip multicultur festiv celebr divers music danc delici food,0.0,0.0,neutral, Happy 
+"Organizing a virtual talent show during challenging times, bringing smiles to classmates' faces! ",organ virtual talent show dure challeng time bring smile to classmat face,0.3,0.1,positive, Happy 

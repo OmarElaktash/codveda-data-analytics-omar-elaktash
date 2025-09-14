@@ -1,0 +1,11 @@
+
+-- Create calculated fields in Tableau:
+
+Average Close:
+WINDOW_AVG(AVG([close]))
+
+MoM Close %:
+(ZN(AVG([close])) - LOOKUP(ZN(AVG([close])), -1)) / ABS(LOOKUP(ZN(AVG([close])), -1))
+
+YTD Volume:
+RUNNING_SUM(SUM([volume]))

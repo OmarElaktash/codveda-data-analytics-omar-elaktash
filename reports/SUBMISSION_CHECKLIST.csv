@@ -1,0 +1,10 @@
+Level,Task,All_Expected_Present,Expected_Keys
+Level1,Task1,True,"CLEAN.csv, CLEANING_REPORT.csv"
+Level1,Task2,True,"eda_summary.csv, correlations.csv, insights.txt"
+Level1,Task3,True,.png
+Level2,Task1,True,"regression_metrics.csv, regression_coefficients.csv, predicted_vs_actual, residuals_histogram"
+Level2,Task2,True,"close_with_moving_averages.png, seasonal_decomposition.png"
+Level2,Task3,True,"elbow_inertia.png, clustered_data.csv, clusters_pca_scatter.png"
+Level3,Task1,True,"model_metrics.csv, confusion_matrix_"
+Level3,Task2,True,"dim_calendar.csv, fact_prices_daily.csv, fact_prices_monthly.csv, powerbi_measures_dax.txt, powerbi_theme.json, tableau_calculations.txt"
+Level3,Task3,True,"sentiment_scored.csv, sentiment_distribution.png, top_words_overall.png"
